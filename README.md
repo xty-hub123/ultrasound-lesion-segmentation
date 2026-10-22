@@ -35,6 +35,44 @@
   掩膜值分布 0~255（重采样导致），统一按 `>127` 二值化。
 - **划分**：官方划分 训练 2303 / 验证 576 / 测试 614（`MainPatient/*.txt`）。
 
+### 下载与准备
+
+原始数据集 zip 约 196MB / 118MB，超过 GitHub 单文件限制，且属于第三方公开数据，
+因此不直接托管在仓库中。运行脚本从公开镜像下载、校验 SHA256 并解压：
+
+```bash
+python3 src/download_data.py --dataset all
+```
+
+脚本会生成：
+
+```
+data/
+├── downloads/
+│   ├── Dataset_BUSI.zip          # 205,873,341 bytes
+│   └── ThyroidNodule-TN3K.zip    # 123,272,953 bytes
+├── BUSI/Dataset_BUSI_with_GT/{benign,malignant,normal}/
+├── TN3K/ThyroidNodule-TN3K/{img,label,MainPatient}/
+└── splits/                       # 已随仓库提供，无需重新生成
+```
+
+仅检查本地文件是否完整（不下载）：
+
+```bash
+python3 src/download_data.py --dataset all --check
+```
+
+SHA256：
+
+```
+Dataset_BUSI.zip        b2ce09f6063a31a73f628b6a6ee1245187cbaec225e93e563735691d68654de7
+ThyroidNodule-TN3K.zip  8b077088b8a842f29f6143ae278d823122c78d066f86bb5fff0201541c94b5f3
+```
+
+数据使用请遵循原数据集条款：BUSI 见 Al-Dhabyani et al., Data in Brief 2020 与
+ModelScope `yurkie/busi` 页面（页面标注 Apache-2.0）；TN3K 见 Gong et al., ISBI 2021
+与 `haifangong/TRFE-Net-for-thyroid-nodule-segmentation` 项目页。
+
 ## 训练协议（两模型完全一致）
 
 - 输入 256×256，ImageNet 归一化
@@ -55,6 +93,7 @@ Dice、IoU、敏感度 SE、特异度 SP、像素准确率 ACC、HD95（95% Haus
 │   ├── downloads/       # 原始 zip
 │   └── splits/          # 生成的划分文件（图像路径<TAB>掩膜路径[,...]）
 ├── src/
+│   ├── download_data.py # 下载/校验/解压 BUSI 与 TN3K
 │   ├── make_splits.py   # 生成划分文件
 │   ├── dataset.py       # 数据集与增强
 │   ├── models.py        # U-Net / Attention U-Net
@@ -92,6 +131,9 @@ python3 src/evaluate.py --checkpoint outputs/checkpoints/attunet_busi_best.pth -
 ## 运行步骤
 
 ```bash
+# 0) 下载并解压数据（首次运行）
+python3 src/download_data.py --dataset all
+
 # 1) 生成划分（已执行过, 可跳过）
 python3 src/make_splits.py
 
