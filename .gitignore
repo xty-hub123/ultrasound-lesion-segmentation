@@ -21,6 +21,9 @@ transformer_ppt/exports/
 # 实验一：脚本运行时生成的演示密钥（可重新生成，禁止提交）
 experiment1_medical_encryption/experiment1_keys/
 
+# 校内 PPT 模板：不随仓库分发；重跑 PPT 时自行放置
+南医大PPT模板.pptx
+
 # Python
 __pycache__/
 *.py[cod]

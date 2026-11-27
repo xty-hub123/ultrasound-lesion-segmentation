@@ -149,7 +149,7 @@ bash finalize_deliverables.sh
 
 - `soffice`（LibreOffice）用于 DOCX/PPTX → PDF
 - PPT 构建需要 `~/.claude/skills/academic-ppt-master/scripts/svg_to_pptx.py`
-  与仓库根目录的 `南医大PPT模板.pptx`
+  与自备的 `南医大PPT模板.pptx`（校内模板，不随仓库提供；放在仓库根目录）
 - 如果只想重建报告和微单元文档，可单独运行：
   ```bash
   python src/make_report_transformer.py
