@@ -24,7 +24,7 @@ from scipy.ndimage import binary_erosion
 
 from dataset import IMAGENET_MEAN, IMAGENET_STD, UltrasoundSegDataset
 from metrics import compute_all
-from models import build_model
+from models import build_model_from_args
 
 METRIC_KEYS = ["dice", "iou", "se", "sp", "acc", "hd95"]
 
@@ -98,7 +98,7 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     use_amp = device.type == "cuda"
 
-    model = build_model(targs["model"], base=targs.get("base", 64))
+    model = build_model_from_args(targs)
     model.load_state_dict(ckpt["model"])
     model.to(device).eval()
 

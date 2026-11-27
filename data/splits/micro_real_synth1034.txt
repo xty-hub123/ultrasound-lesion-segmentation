@@ -1,0 +1,1551 @@
+BUSI/Dataset_BUSI_with_GT/benign/benign (1).png	BUSI/Dataset_BUSI_with_GT/benign/benign (1)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (10).png	BUSI/Dataset_BUSI_with_GT/benign/benign (10)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (100).png	BUSI/Dataset_BUSI_with_GT/benign/benign (100)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (100)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (102).png	BUSI/Dataset_BUSI_with_GT/benign/benign (102)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (103).png	BUSI/Dataset_BUSI_with_GT/benign/benign (103)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (104).png	BUSI/Dataset_BUSI_with_GT/benign/benign (104)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (105).png	BUSI/Dataset_BUSI_with_GT/benign/benign (105)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (106).png	BUSI/Dataset_BUSI_with_GT/benign/benign (106)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (107).png	BUSI/Dataset_BUSI_with_GT/benign/benign (107)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (108).png	BUSI/Dataset_BUSI_with_GT/benign/benign (108)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (109).png	BUSI/Dataset_BUSI_with_GT/benign/benign (109)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (111).png	BUSI/Dataset_BUSI_with_GT/benign/benign (111)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (114).png	BUSI/Dataset_BUSI_with_GT/benign/benign (114)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (115).png	BUSI/Dataset_BUSI_with_GT/benign/benign (115)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (116).png	BUSI/Dataset_BUSI_with_GT/benign/benign (116)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (117).png	BUSI/Dataset_BUSI_with_GT/benign/benign (117)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (118).png	BUSI/Dataset_BUSI_with_GT/benign/benign (118)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (120).png	BUSI/Dataset_BUSI_with_GT/benign/benign (120)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (121).png	BUSI/Dataset_BUSI_with_GT/benign/benign (121)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (122).png	BUSI/Dataset_BUSI_with_GT/benign/benign (122)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (123).png	BUSI/Dataset_BUSI_with_GT/benign/benign (123)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (124).png	BUSI/Dataset_BUSI_with_GT/benign/benign (124)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (125).png	BUSI/Dataset_BUSI_with_GT/benign/benign (125)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (126).png	BUSI/Dataset_BUSI_with_GT/benign/benign (126)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (127).png	BUSI/Dataset_BUSI_with_GT/benign/benign (127)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (128).png	BUSI/Dataset_BUSI_with_GT/benign/benign (128)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (129).png	BUSI/Dataset_BUSI_with_GT/benign/benign (129)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (13).png	BUSI/Dataset_BUSI_with_GT/benign/benign (13)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (131).png	BUSI/Dataset_BUSI_with_GT/benign/benign (131)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (132).png	BUSI/Dataset_BUSI_with_GT/benign/benign (132)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (133).png	BUSI/Dataset_BUSI_with_GT/benign/benign (133)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (134).png	BUSI/Dataset_BUSI_with_GT/benign/benign (134)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (136).png	BUSI/Dataset_BUSI_with_GT/benign/benign (136)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (137).png	BUSI/Dataset_BUSI_with_GT/benign/benign (137)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (138).png	BUSI/Dataset_BUSI_with_GT/benign/benign (138)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (14).png	BUSI/Dataset_BUSI_with_GT/benign/benign (14)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (140).png	BUSI/Dataset_BUSI_with_GT/benign/benign (140)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (142).png	BUSI/Dataset_BUSI_with_GT/benign/benign (142)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (144).png	BUSI/Dataset_BUSI_with_GT/benign/benign (144)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (147).png	BUSI/Dataset_BUSI_with_GT/benign/benign (147)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (148).png	BUSI/Dataset_BUSI_with_GT/benign/benign (148)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (149).png	BUSI/Dataset_BUSI_with_GT/benign/benign (149)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (15).png	BUSI/Dataset_BUSI_with_GT/benign/benign (15)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (151).png	BUSI/Dataset_BUSI_with_GT/benign/benign (151)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (152).png	BUSI/Dataset_BUSI_with_GT/benign/benign (152)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (153).png	BUSI/Dataset_BUSI_with_GT/benign/benign (153)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (154).png	BUSI/Dataset_BUSI_with_GT/benign/benign (154)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (155).png	BUSI/Dataset_BUSI_with_GT/benign/benign (155)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (157).png	BUSI/Dataset_BUSI_with_GT/benign/benign (157)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (158).png	BUSI/Dataset_BUSI_with_GT/benign/benign (158)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (159).png	BUSI/Dataset_BUSI_with_GT/benign/benign (159)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (16).png	BUSI/Dataset_BUSI_with_GT/benign/benign (16)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (160).png	BUSI/Dataset_BUSI_with_GT/benign/benign (160)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (161).png	BUSI/Dataset_BUSI_with_GT/benign/benign (161)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (162).png	BUSI/Dataset_BUSI_with_GT/benign/benign (162)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (164).png	BUSI/Dataset_BUSI_with_GT/benign/benign (164)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (165).png	BUSI/Dataset_BUSI_with_GT/benign/benign (165)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (166).png	BUSI/Dataset_BUSI_with_GT/benign/benign (166)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (167).png	BUSI/Dataset_BUSI_with_GT/benign/benign (167)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (168).png	BUSI/Dataset_BUSI_with_GT/benign/benign (168)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (169).png	BUSI/Dataset_BUSI_with_GT/benign/benign (169)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (17).png	BUSI/Dataset_BUSI_with_GT/benign/benign (17)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (171).png	BUSI/Dataset_BUSI_with_GT/benign/benign (171)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (173).png	BUSI/Dataset_BUSI_with_GT/benign/benign (173)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (173)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (175).png	BUSI/Dataset_BUSI_with_GT/benign/benign (175)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (176).png	BUSI/Dataset_BUSI_with_GT/benign/benign (176)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (177).png	BUSI/Dataset_BUSI_with_GT/benign/benign (177)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (178).png	BUSI/Dataset_BUSI_with_GT/benign/benign (178)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (179).png	BUSI/Dataset_BUSI_with_GT/benign/benign (179)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (18).png	BUSI/Dataset_BUSI_with_GT/benign/benign (18)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (180).png	BUSI/Dataset_BUSI_with_GT/benign/benign (180)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (181).png	BUSI/Dataset_BUSI_with_GT/benign/benign (181)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (181)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (182).png	BUSI/Dataset_BUSI_with_GT/benign/benign (182)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (183).png	BUSI/Dataset_BUSI_with_GT/benign/benign (183)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (184).png	BUSI/Dataset_BUSI_with_GT/benign/benign (184)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (185).png	BUSI/Dataset_BUSI_with_GT/benign/benign (185)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (186).png	BUSI/Dataset_BUSI_with_GT/benign/benign (186)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (187).png	BUSI/Dataset_BUSI_with_GT/benign/benign (187)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (189).png	BUSI/Dataset_BUSI_with_GT/benign/benign (189)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (19).png	BUSI/Dataset_BUSI_with_GT/benign/benign (19)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (191).png	BUSI/Dataset_BUSI_with_GT/benign/benign (191)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (192).png	BUSI/Dataset_BUSI_with_GT/benign/benign (192)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (193).png	BUSI/Dataset_BUSI_with_GT/benign/benign (193)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (194).png	BUSI/Dataset_BUSI_with_GT/benign/benign (194)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (195).png	BUSI/Dataset_BUSI_with_GT/benign/benign (195)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (195)_mask_1.png,BUSI/Dataset_BUSI_with_GT/benign/benign (195)_mask_2.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (197).png	BUSI/Dataset_BUSI_with_GT/benign/benign (197)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (198).png	BUSI/Dataset_BUSI_with_GT/benign/benign (198)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (200).png	BUSI/Dataset_BUSI_with_GT/benign/benign (200)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (202).png	BUSI/Dataset_BUSI_with_GT/benign/benign (202)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (204).png	BUSI/Dataset_BUSI_with_GT/benign/benign (204)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (205).png	BUSI/Dataset_BUSI_with_GT/benign/benign (205)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (207).png	BUSI/Dataset_BUSI_with_GT/benign/benign (207)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (208).png	BUSI/Dataset_BUSI_with_GT/benign/benign (208)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (209).png	BUSI/Dataset_BUSI_with_GT/benign/benign (209)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (21).png	BUSI/Dataset_BUSI_with_GT/benign/benign (21)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (210).png	BUSI/Dataset_BUSI_with_GT/benign/benign (210)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (212).png	BUSI/Dataset_BUSI_with_GT/benign/benign (212)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (213).png	BUSI/Dataset_BUSI_with_GT/benign/benign (213)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (214).png	BUSI/Dataset_BUSI_with_GT/benign/benign (214)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (215).png	BUSI/Dataset_BUSI_with_GT/benign/benign (215)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (216).png	BUSI/Dataset_BUSI_with_GT/benign/benign (216)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (217).png	BUSI/Dataset_BUSI_with_GT/benign/benign (217)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (218).png	BUSI/Dataset_BUSI_with_GT/benign/benign (218)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (219).png	BUSI/Dataset_BUSI_with_GT/benign/benign (219)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (22).png	BUSI/Dataset_BUSI_with_GT/benign/benign (22)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (222).png	BUSI/Dataset_BUSI_with_GT/benign/benign (222)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (223).png	BUSI/Dataset_BUSI_with_GT/benign/benign (223)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (224).png	BUSI/Dataset_BUSI_with_GT/benign/benign (224)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (226).png	BUSI/Dataset_BUSI_with_GT/benign/benign (226)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (228).png	BUSI/Dataset_BUSI_with_GT/benign/benign (228)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (229).png	BUSI/Dataset_BUSI_with_GT/benign/benign (229)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (23).png	BUSI/Dataset_BUSI_with_GT/benign/benign (23)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (230).png	BUSI/Dataset_BUSI_with_GT/benign/benign (230)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (231).png	BUSI/Dataset_BUSI_with_GT/benign/benign (231)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (233).png	BUSI/Dataset_BUSI_with_GT/benign/benign (233)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (235).png	BUSI/Dataset_BUSI_with_GT/benign/benign (235)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (236).png	BUSI/Dataset_BUSI_with_GT/benign/benign (236)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (237).png	BUSI/Dataset_BUSI_with_GT/benign/benign (237)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (238).png	BUSI/Dataset_BUSI_with_GT/benign/benign (238)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (239).png	BUSI/Dataset_BUSI_with_GT/benign/benign (239)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (24).png	BUSI/Dataset_BUSI_with_GT/benign/benign (24)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (240).png	BUSI/Dataset_BUSI_with_GT/benign/benign (240)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (241).png	BUSI/Dataset_BUSI_with_GT/benign/benign (241)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (242).png	BUSI/Dataset_BUSI_with_GT/benign/benign (242)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (243).png	BUSI/Dataset_BUSI_with_GT/benign/benign (243)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (244).png	BUSI/Dataset_BUSI_with_GT/benign/benign (244)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (245).png	BUSI/Dataset_BUSI_with_GT/benign/benign (245)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (246).png	BUSI/Dataset_BUSI_with_GT/benign/benign (246)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (247).png	BUSI/Dataset_BUSI_with_GT/benign/benign (247)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (248).png	BUSI/Dataset_BUSI_with_GT/benign/benign (248)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (249).png	BUSI/Dataset_BUSI_with_GT/benign/benign (249)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (25).png	BUSI/Dataset_BUSI_with_GT/benign/benign (25)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (25)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (250).png	BUSI/Dataset_BUSI_with_GT/benign/benign (250)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (251).png	BUSI/Dataset_BUSI_with_GT/benign/benign (251)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (252).png	BUSI/Dataset_BUSI_with_GT/benign/benign (252)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (253).png	BUSI/Dataset_BUSI_with_GT/benign/benign (253)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (255).png	BUSI/Dataset_BUSI_with_GT/benign/benign (255)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (257).png	BUSI/Dataset_BUSI_with_GT/benign/benign (257)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (259).png	BUSI/Dataset_BUSI_with_GT/benign/benign (259)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (26).png	BUSI/Dataset_BUSI_with_GT/benign/benign (26)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (260).png	BUSI/Dataset_BUSI_with_GT/benign/benign (260)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (261).png	BUSI/Dataset_BUSI_with_GT/benign/benign (261)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (263).png	BUSI/Dataset_BUSI_with_GT/benign/benign (263)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (265).png	BUSI/Dataset_BUSI_with_GT/benign/benign (265)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (268).png	BUSI/Dataset_BUSI_with_GT/benign/benign (268)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (269).png	BUSI/Dataset_BUSI_with_GT/benign/benign (269)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (270).png	BUSI/Dataset_BUSI_with_GT/benign/benign (270)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (271).png	BUSI/Dataset_BUSI_with_GT/benign/benign (271)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (272).png	BUSI/Dataset_BUSI_with_GT/benign/benign (272)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (275).png	BUSI/Dataset_BUSI_with_GT/benign/benign (275)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (276).png	BUSI/Dataset_BUSI_with_GT/benign/benign (276)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (277).png	BUSI/Dataset_BUSI_with_GT/benign/benign (277)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (278).png	BUSI/Dataset_BUSI_with_GT/benign/benign (278)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (279).png	BUSI/Dataset_BUSI_with_GT/benign/benign (279)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (28).png	BUSI/Dataset_BUSI_with_GT/benign/benign (28)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (280).png	BUSI/Dataset_BUSI_with_GT/benign/benign (280)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (281).png	BUSI/Dataset_BUSI_with_GT/benign/benign (281)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (282).png	BUSI/Dataset_BUSI_with_GT/benign/benign (282)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (283).png	BUSI/Dataset_BUSI_with_GT/benign/benign (283)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (284).png	BUSI/Dataset_BUSI_with_GT/benign/benign (284)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (285).png	BUSI/Dataset_BUSI_with_GT/benign/benign (285)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (286).png	BUSI/Dataset_BUSI_with_GT/benign/benign (286)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (287).png	BUSI/Dataset_BUSI_with_GT/benign/benign (287)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (288).png	BUSI/Dataset_BUSI_with_GT/benign/benign (288)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (289).png	BUSI/Dataset_BUSI_with_GT/benign/benign (289)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (29).png	BUSI/Dataset_BUSI_with_GT/benign/benign (29)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (290).png	BUSI/Dataset_BUSI_with_GT/benign/benign (290)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (291).png	BUSI/Dataset_BUSI_with_GT/benign/benign (291)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (293).png	BUSI/Dataset_BUSI_with_GT/benign/benign (293)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (295).png	BUSI/Dataset_BUSI_with_GT/benign/benign (295)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (296).png	BUSI/Dataset_BUSI_with_GT/benign/benign (296)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (297).png	BUSI/Dataset_BUSI_with_GT/benign/benign (297)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (298).png	BUSI/Dataset_BUSI_with_GT/benign/benign (298)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (299).png	BUSI/Dataset_BUSI_with_GT/benign/benign (299)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (3).png	BUSI/Dataset_BUSI_with_GT/benign/benign (3)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (30).png	BUSI/Dataset_BUSI_with_GT/benign/benign (30)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (300).png	BUSI/Dataset_BUSI_with_GT/benign/benign (300)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (301).png	BUSI/Dataset_BUSI_with_GT/benign/benign (301)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (302).png	BUSI/Dataset_BUSI_with_GT/benign/benign (302)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (303).png	BUSI/Dataset_BUSI_with_GT/benign/benign (303)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (304).png	BUSI/Dataset_BUSI_with_GT/benign/benign (304)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (306).png	BUSI/Dataset_BUSI_with_GT/benign/benign (306)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (307).png	BUSI/Dataset_BUSI_with_GT/benign/benign (307)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (309).png	BUSI/Dataset_BUSI_with_GT/benign/benign (309)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (31).png	BUSI/Dataset_BUSI_with_GT/benign/benign (31)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (311).png	BUSI/Dataset_BUSI_with_GT/benign/benign (311)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (312).png	BUSI/Dataset_BUSI_with_GT/benign/benign (312)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (313).png	BUSI/Dataset_BUSI_with_GT/benign/benign (313)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (314).png	BUSI/Dataset_BUSI_with_GT/benign/benign (314)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (315).png	BUSI/Dataset_BUSI_with_GT/benign/benign (315)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (315)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (316).png	BUSI/Dataset_BUSI_with_GT/benign/benign (316)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (317).png	BUSI/Dataset_BUSI_with_GT/benign/benign (317)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (318).png	BUSI/Dataset_BUSI_with_GT/benign/benign (318)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (319).png	BUSI/Dataset_BUSI_with_GT/benign/benign (319)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (32).png	BUSI/Dataset_BUSI_with_GT/benign/benign (32)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (320).png	BUSI/Dataset_BUSI_with_GT/benign/benign (320)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (321).png	BUSI/Dataset_BUSI_with_GT/benign/benign (321)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (322).png	BUSI/Dataset_BUSI_with_GT/benign/benign (322)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (323).png	BUSI/Dataset_BUSI_with_GT/benign/benign (323)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (324).png	BUSI/Dataset_BUSI_with_GT/benign/benign (324)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (325).png	BUSI/Dataset_BUSI_with_GT/benign/benign (325)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (326).png	BUSI/Dataset_BUSI_with_GT/benign/benign (326)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (327).png	BUSI/Dataset_BUSI_with_GT/benign/benign (327)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (328).png	BUSI/Dataset_BUSI_with_GT/benign/benign (328)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (329).png	BUSI/Dataset_BUSI_with_GT/benign/benign (329)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (33).png	BUSI/Dataset_BUSI_with_GT/benign/benign (33)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (330).png	BUSI/Dataset_BUSI_with_GT/benign/benign (330)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (332).png	BUSI/Dataset_BUSI_with_GT/benign/benign (332)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (333).png	BUSI/Dataset_BUSI_with_GT/benign/benign (333)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (334).png	BUSI/Dataset_BUSI_with_GT/benign/benign (334)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (335).png	BUSI/Dataset_BUSI_with_GT/benign/benign (335)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (336).png	BUSI/Dataset_BUSI_with_GT/benign/benign (336)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (337).png	BUSI/Dataset_BUSI_with_GT/benign/benign (337)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (338).png	BUSI/Dataset_BUSI_with_GT/benign/benign (338)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (339).png	BUSI/Dataset_BUSI_with_GT/benign/benign (339)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (34).png	BUSI/Dataset_BUSI_with_GT/benign/benign (34)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (340).png	BUSI/Dataset_BUSI_with_GT/benign/benign (340)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (341).png	BUSI/Dataset_BUSI_with_GT/benign/benign (341)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (342).png	BUSI/Dataset_BUSI_with_GT/benign/benign (342)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (343).png	BUSI/Dataset_BUSI_with_GT/benign/benign (343)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (344).png	BUSI/Dataset_BUSI_with_GT/benign/benign (344)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (345).png	BUSI/Dataset_BUSI_with_GT/benign/benign (345)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (347).png	BUSI/Dataset_BUSI_with_GT/benign/benign (347)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (348).png	BUSI/Dataset_BUSI_with_GT/benign/benign (348)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (349).png	BUSI/Dataset_BUSI_with_GT/benign/benign (349)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (35).png	BUSI/Dataset_BUSI_with_GT/benign/benign (35)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (351).png	BUSI/Dataset_BUSI_with_GT/benign/benign (351)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (352).png	BUSI/Dataset_BUSI_with_GT/benign/benign (352)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (354).png	BUSI/Dataset_BUSI_with_GT/benign/benign (354)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (355).png	BUSI/Dataset_BUSI_with_GT/benign/benign (355)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (356).png	BUSI/Dataset_BUSI_with_GT/benign/benign (356)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (357).png	BUSI/Dataset_BUSI_with_GT/benign/benign (357)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (359).png	BUSI/Dataset_BUSI_with_GT/benign/benign (359)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (36).png	BUSI/Dataset_BUSI_with_GT/benign/benign (36)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (360).png	BUSI/Dataset_BUSI_with_GT/benign/benign (360)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (361).png	BUSI/Dataset_BUSI_with_GT/benign/benign (361)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (362).png	BUSI/Dataset_BUSI_with_GT/benign/benign (362)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (363).png	BUSI/Dataset_BUSI_with_GT/benign/benign (363)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (364).png	BUSI/Dataset_BUSI_with_GT/benign/benign (364)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (366).png	BUSI/Dataset_BUSI_with_GT/benign/benign (366)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (367).png	BUSI/Dataset_BUSI_with_GT/benign/benign (367)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (368).png	BUSI/Dataset_BUSI_with_GT/benign/benign (368)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (369).png	BUSI/Dataset_BUSI_with_GT/benign/benign (369)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (37).png	BUSI/Dataset_BUSI_with_GT/benign/benign (37)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (372).png	BUSI/Dataset_BUSI_with_GT/benign/benign (372)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (373).png	BUSI/Dataset_BUSI_with_GT/benign/benign (373)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (374).png	BUSI/Dataset_BUSI_with_GT/benign/benign (374)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (375).png	BUSI/Dataset_BUSI_with_GT/benign/benign (375)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (376).png	BUSI/Dataset_BUSI_with_GT/benign/benign (376)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (379).png	BUSI/Dataset_BUSI_with_GT/benign/benign (379)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (38).png	BUSI/Dataset_BUSI_with_GT/benign/benign (38)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (380).png	BUSI/Dataset_BUSI_with_GT/benign/benign (380)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (381).png	BUSI/Dataset_BUSI_with_GT/benign/benign (381)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (382).png	BUSI/Dataset_BUSI_with_GT/benign/benign (382)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (383).png	BUSI/Dataset_BUSI_with_GT/benign/benign (383)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (385).png	BUSI/Dataset_BUSI_with_GT/benign/benign (385)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (386).png	BUSI/Dataset_BUSI_with_GT/benign/benign (386)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (387).png	BUSI/Dataset_BUSI_with_GT/benign/benign (387)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (388).png	BUSI/Dataset_BUSI_with_GT/benign/benign (388)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (39).png	BUSI/Dataset_BUSI_with_GT/benign/benign (39)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (390).png	BUSI/Dataset_BUSI_with_GT/benign/benign (390)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (391).png	BUSI/Dataset_BUSI_with_GT/benign/benign (391)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (393).png	BUSI/Dataset_BUSI_with_GT/benign/benign (393)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (395).png	BUSI/Dataset_BUSI_with_GT/benign/benign (395)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (396).png	BUSI/Dataset_BUSI_with_GT/benign/benign (396)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (397).png	BUSI/Dataset_BUSI_with_GT/benign/benign (397)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (398).png	BUSI/Dataset_BUSI_with_GT/benign/benign (398)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (4).png	BUSI/Dataset_BUSI_with_GT/benign/benign (4)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (4)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (40).png	BUSI/Dataset_BUSI_with_GT/benign/benign (40)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (400).png	BUSI/Dataset_BUSI_with_GT/benign/benign (400)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (401).png	BUSI/Dataset_BUSI_with_GT/benign/benign (401)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (402).png	BUSI/Dataset_BUSI_with_GT/benign/benign (402)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (404).png	BUSI/Dataset_BUSI_with_GT/benign/benign (404)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (405).png	BUSI/Dataset_BUSI_with_GT/benign/benign (405)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (406).png	BUSI/Dataset_BUSI_with_GT/benign/benign (406)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (407).png	BUSI/Dataset_BUSI_with_GT/benign/benign (407)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (409).png	BUSI/Dataset_BUSI_with_GT/benign/benign (409)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (41).png	BUSI/Dataset_BUSI_with_GT/benign/benign (41)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (411).png	BUSI/Dataset_BUSI_with_GT/benign/benign (411)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (412).png	BUSI/Dataset_BUSI_with_GT/benign/benign (412)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (413).png	BUSI/Dataset_BUSI_with_GT/benign/benign (413)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (414).png	BUSI/Dataset_BUSI_with_GT/benign/benign (414)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (415).png	BUSI/Dataset_BUSI_with_GT/benign/benign (415)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (416).png	BUSI/Dataset_BUSI_with_GT/benign/benign (416)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (417).png	BUSI/Dataset_BUSI_with_GT/benign/benign (417)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (418).png	BUSI/Dataset_BUSI_with_GT/benign/benign (418)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (419).png	BUSI/Dataset_BUSI_with_GT/benign/benign (419)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (42).png	BUSI/Dataset_BUSI_with_GT/benign/benign (42)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (421).png	BUSI/Dataset_BUSI_with_GT/benign/benign (421)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (424).png	BUSI/Dataset_BUSI_with_GT/benign/benign (424)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (424)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (425).png	BUSI/Dataset_BUSI_with_GT/benign/benign (425)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (426).png	BUSI/Dataset_BUSI_with_GT/benign/benign (426)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (427).png	BUSI/Dataset_BUSI_with_GT/benign/benign (427)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (428).png	BUSI/Dataset_BUSI_with_GT/benign/benign (428)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (43).png	BUSI/Dataset_BUSI_with_GT/benign/benign (43)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (430).png	BUSI/Dataset_BUSI_with_GT/benign/benign (430)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (431).png	BUSI/Dataset_BUSI_with_GT/benign/benign (431)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (432).png	BUSI/Dataset_BUSI_with_GT/benign/benign (432)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (433).png	BUSI/Dataset_BUSI_with_GT/benign/benign (433)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (434).png	BUSI/Dataset_BUSI_with_GT/benign/benign (434)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (436).png	BUSI/Dataset_BUSI_with_GT/benign/benign (436)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (437).png	BUSI/Dataset_BUSI_with_GT/benign/benign (437)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (46).png	BUSI/Dataset_BUSI_with_GT/benign/benign (46)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (48).png	BUSI/Dataset_BUSI_with_GT/benign/benign (48)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (49).png	BUSI/Dataset_BUSI_with_GT/benign/benign (49)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (5).png	BUSI/Dataset_BUSI_with_GT/benign/benign (5)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (50).png	BUSI/Dataset_BUSI_with_GT/benign/benign (50)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (51).png	BUSI/Dataset_BUSI_with_GT/benign/benign (51)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (52).png	BUSI/Dataset_BUSI_with_GT/benign/benign (52)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (53).png	BUSI/Dataset_BUSI_with_GT/benign/benign (53)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (54).png	BUSI/Dataset_BUSI_with_GT/benign/benign (54)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (54)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (56).png	BUSI/Dataset_BUSI_with_GT/benign/benign (56)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (58).png	BUSI/Dataset_BUSI_with_GT/benign/benign (58)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (58)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (59).png	BUSI/Dataset_BUSI_with_GT/benign/benign (59)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (6).png	BUSI/Dataset_BUSI_with_GT/benign/benign (6)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (60).png	BUSI/Dataset_BUSI_with_GT/benign/benign (60)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (62).png	BUSI/Dataset_BUSI_with_GT/benign/benign (62)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (63).png	BUSI/Dataset_BUSI_with_GT/benign/benign (63)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (64).png	BUSI/Dataset_BUSI_with_GT/benign/benign (64)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (65).png	BUSI/Dataset_BUSI_with_GT/benign/benign (65)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (67).png	BUSI/Dataset_BUSI_with_GT/benign/benign (67)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (69).png	BUSI/Dataset_BUSI_with_GT/benign/benign (69)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (7).png	BUSI/Dataset_BUSI_with_GT/benign/benign (7)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (70).png	BUSI/Dataset_BUSI_with_GT/benign/benign (70)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (71).png	BUSI/Dataset_BUSI_with_GT/benign/benign (71)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (72).png	BUSI/Dataset_BUSI_with_GT/benign/benign (72)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (73).png	BUSI/Dataset_BUSI_with_GT/benign/benign (73)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (74).png	BUSI/Dataset_BUSI_with_GT/benign/benign (74)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (75).png	BUSI/Dataset_BUSI_with_GT/benign/benign (75)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (76).png	BUSI/Dataset_BUSI_with_GT/benign/benign (76)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (77).png	BUSI/Dataset_BUSI_with_GT/benign/benign (77)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (78).png	BUSI/Dataset_BUSI_with_GT/benign/benign (78)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (79).png	BUSI/Dataset_BUSI_with_GT/benign/benign (79)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (8).png	BUSI/Dataset_BUSI_with_GT/benign/benign (8)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (81).png	BUSI/Dataset_BUSI_with_GT/benign/benign (81)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (83).png	BUSI/Dataset_BUSI_with_GT/benign/benign (83)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (83)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (84).png	BUSI/Dataset_BUSI_with_GT/benign/benign (84)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (86).png	BUSI/Dataset_BUSI_with_GT/benign/benign (86)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (87).png	BUSI/Dataset_BUSI_with_GT/benign/benign (87)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (89).png	BUSI/Dataset_BUSI_with_GT/benign/benign (89)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (9).png	BUSI/Dataset_BUSI_with_GT/benign/benign (9)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (91).png	BUSI/Dataset_BUSI_with_GT/benign/benign (91)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (92).png	BUSI/Dataset_BUSI_with_GT/benign/benign (92)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (92)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (93).png	BUSI/Dataset_BUSI_with_GT/benign/benign (93)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (93)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (94).png	BUSI/Dataset_BUSI_with_GT/benign/benign (94)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (95).png	BUSI/Dataset_BUSI_with_GT/benign/benign (95)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (97).png	BUSI/Dataset_BUSI_with_GT/benign/benign (97)_mask.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (98).png	BUSI/Dataset_BUSI_with_GT/benign/benign (98)_mask.png,BUSI/Dataset_BUSI_with_GT/benign/benign (98)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/benign/benign (99).png	BUSI/Dataset_BUSI_with_GT/benign/benign (99)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (1).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (1)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (10).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (10)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (100).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (100)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (101).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (101)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (102).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (102)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (103).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (103)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (105).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (105)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (106).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (106)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (109).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (109)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (11).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (11)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (110).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (110)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (111).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (111)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (112).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (112)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (113).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (113)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (114).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (114)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (115).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (115)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (116).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (116)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (117).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (117)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (118).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (118)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (119).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (119)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (12).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (12)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (120).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (120)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (121).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (121)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (124).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (124)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (125).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (125)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (126).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (126)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (127).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (127)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (128).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (128)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (129).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (129)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (13).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (13)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (130).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (130)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (131).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (131)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (132).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (132)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (133).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (133)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (137).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (137)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (138).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (138)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (139).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (139)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (140).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (140)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (141).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (141)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (142).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (142)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (143).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (143)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (144).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (144)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (146).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (146)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (148).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (148)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (149).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (149)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (152).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (152)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (154).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (154)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (155).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (155)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (157).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (157)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (158).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (158)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (159).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (159)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (16).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (16)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (161).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (161)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (162).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (162)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (163).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (163)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (164).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (164)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (165).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (165)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (166).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (166)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (167).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (167)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (168).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (168)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (169).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (169)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (170).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (170)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (171).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (171)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (172).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (172)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (173).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (173)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (174).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (174)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (175).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (175)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (177).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (177)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (178).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (178)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (179).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (179)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (182).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (182)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (184).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (184)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (185).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (185)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (186).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (186)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (188).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (188)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (189).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (189)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (19).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (19)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (190).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (190)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (191).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (191)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (192).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (192)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (195).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (195)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (196).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (196)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (197).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (197)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (198).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (198)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (199).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (199)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (2).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (2)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (20).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (20)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (200).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (200)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (201).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (201)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (202).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (202)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (203).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (203)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (205).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (205)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (206).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (206)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (208).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (208)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (209).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (209)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (21).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (21)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (210).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (210)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (22).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (22)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (23).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (23)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (24).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (24)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (25).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (25)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (26).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (26)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (27).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (27)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (28).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (28)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (29).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (29)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (3).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (3)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (30).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (30)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (31).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (31)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (32).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (32)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (33).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (33)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (34).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (34)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (35).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (35)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (36).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (36)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (37).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (37)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (38).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (38)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (4).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (4)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (40).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (40)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (41).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (41)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (42).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (42)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (43).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (43)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (44).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (44)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (45).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (45)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (46).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (46)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (47).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (47)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (48).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (48)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (49).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (49)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (5).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (5)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (50).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (50)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (51).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (51)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (53).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (53)_mask.png,BUSI/Dataset_BUSI_with_GT/malignant/malignant (53)_mask_1.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (54).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (54)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (55).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (55)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (56).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (56)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (57).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (57)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (58).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (58)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (59).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (59)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (6).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (6)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (60).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (60)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (62).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (62)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (65).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (65)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (66).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (66)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (68).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (68)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (69).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (69)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (7).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (7)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (70).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (70)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (72).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (72)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (73).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (73)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (74).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (74)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (75).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (75)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (76).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (76)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (77).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (77)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (78).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (78)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (79).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (79)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (8).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (8)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (83).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (83)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (84).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (84)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (85).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (85)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (87).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (87)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (88).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (88)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (89).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (89)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (9).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (9)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (90).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (90)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (91).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (91)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (94).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (94)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (95).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (95)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (96).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (96)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (97).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (97)_mask.png
+BUSI/Dataset_BUSI_with_GT/malignant/malignant (98).png	BUSI/Dataset_BUSI_with_GT/malignant/malignant (98)_mask.png
+BUSI_synth/synth1034/images/synth_202_00000.png	BUSI_synth/synth1034/masks/synth_202_00000.png
+BUSI_synth/synth1034/images/synth_202_00001.png	BUSI_synth/synth1034/masks/synth_202_00001.png
+BUSI_synth/synth1034/images/synth_202_00002.png	BUSI_synth/synth1034/masks/synth_202_00002.png
+BUSI_synth/synth1034/images/synth_202_00003.png	BUSI_synth/synth1034/masks/synth_202_00003.png
+BUSI_synth/synth1034/images/synth_202_00004.png	BUSI_synth/synth1034/masks/synth_202_00004.png
+BUSI_synth/synth1034/images/synth_202_00005.png	BUSI_synth/synth1034/masks/synth_202_00005.png
+BUSI_synth/synth1034/images/synth_202_00006.png	BUSI_synth/synth1034/masks/synth_202_00006.png
+BUSI_synth/synth1034/images/synth_202_00007.png	BUSI_synth/synth1034/masks/synth_202_00007.png
+BUSI_synth/synth1034/images/synth_202_00008.png	BUSI_synth/synth1034/masks/synth_202_00008.png
+BUSI_synth/synth1034/images/synth_202_00009.png	BUSI_synth/synth1034/masks/synth_202_00009.png
+BUSI_synth/synth1034/images/synth_202_00010.png	BUSI_synth/synth1034/masks/synth_202_00010.png
+BUSI_synth/synth1034/images/synth_202_00011.png	BUSI_synth/synth1034/masks/synth_202_00011.png
+BUSI_synth/synth1034/images/synth_202_00012.png	BUSI_synth/synth1034/masks/synth_202_00012.png
+BUSI_synth/synth1034/images/synth_202_00013.png	BUSI_synth/synth1034/masks/synth_202_00013.png
+BUSI_synth/synth1034/images/synth_202_00014.png	BUSI_synth/synth1034/masks/synth_202_00014.png
+BUSI_synth/synth1034/images/synth_202_00015.png	BUSI_synth/synth1034/masks/synth_202_00015.png
+BUSI_synth/synth1034/images/synth_202_00016.png	BUSI_synth/synth1034/masks/synth_202_00016.png
+BUSI_synth/synth1034/images/synth_202_00017.png	BUSI_synth/synth1034/masks/synth_202_00017.png
+BUSI_synth/synth1034/images/synth_202_00018.png	BUSI_synth/synth1034/masks/synth_202_00018.png
+BUSI_synth/synth1034/images/synth_202_00019.png	BUSI_synth/synth1034/masks/synth_202_00019.png
+BUSI_synth/synth1034/images/synth_202_00020.png	BUSI_synth/synth1034/masks/synth_202_00020.png
+BUSI_synth/synth1034/images/synth_202_00021.png	BUSI_synth/synth1034/masks/synth_202_00021.png
+BUSI_synth/synth1034/images/synth_202_00022.png	BUSI_synth/synth1034/masks/synth_202_00022.png
+BUSI_synth/synth1034/images/synth_202_00023.png	BUSI_synth/synth1034/masks/synth_202_00023.png
+BUSI_synth/synth1034/images/synth_202_00024.png	BUSI_synth/synth1034/masks/synth_202_00024.png
+BUSI_synth/synth1034/images/synth_202_00025.png	BUSI_synth/synth1034/masks/synth_202_00025.png
+BUSI_synth/synth1034/images/synth_202_00026.png	BUSI_synth/synth1034/masks/synth_202_00026.png
+BUSI_synth/synth1034/images/synth_202_00027.png	BUSI_synth/synth1034/masks/synth_202_00027.png
+BUSI_synth/synth1034/images/synth_202_00028.png	BUSI_synth/synth1034/masks/synth_202_00028.png
+BUSI_synth/synth1034/images/synth_202_00029.png	BUSI_synth/synth1034/masks/synth_202_00029.png
+BUSI_synth/synth1034/images/synth_202_00030.png	BUSI_synth/synth1034/masks/synth_202_00030.png
+BUSI_synth/synth1034/images/synth_202_00031.png	BUSI_synth/synth1034/masks/synth_202_00031.png
+BUSI_synth/synth1034/images/synth_202_00032.png	BUSI_synth/synth1034/masks/synth_202_00032.png
+BUSI_synth/synth1034/images/synth_202_00033.png	BUSI_synth/synth1034/masks/synth_202_00033.png
+BUSI_synth/synth1034/images/synth_202_00034.png	BUSI_synth/synth1034/masks/synth_202_00034.png
+BUSI_synth/synth1034/images/synth_202_00035.png	BUSI_synth/synth1034/masks/synth_202_00035.png
+BUSI_synth/synth1034/images/synth_202_00036.png	BUSI_synth/synth1034/masks/synth_202_00036.png
+BUSI_synth/synth1034/images/synth_202_00037.png	BUSI_synth/synth1034/masks/synth_202_00037.png
+BUSI_synth/synth1034/images/synth_202_00038.png	BUSI_synth/synth1034/masks/synth_202_00038.png
+BUSI_synth/synth1034/images/synth_202_00039.png	BUSI_synth/synth1034/masks/synth_202_00039.png
+BUSI_synth/synth1034/images/synth_202_00040.png	BUSI_synth/synth1034/masks/synth_202_00040.png
+BUSI_synth/synth1034/images/synth_202_00041.png	BUSI_synth/synth1034/masks/synth_202_00041.png
+BUSI_synth/synth1034/images/synth_202_00042.png	BUSI_synth/synth1034/masks/synth_202_00042.png
+BUSI_synth/synth1034/images/synth_202_00043.png	BUSI_synth/synth1034/masks/synth_202_00043.png
+BUSI_synth/synth1034/images/synth_202_00044.png	BUSI_synth/synth1034/masks/synth_202_00044.png
+BUSI_synth/synth1034/images/synth_202_00045.png	BUSI_synth/synth1034/masks/synth_202_00045.png
+BUSI_synth/synth1034/images/synth_202_00046.png	BUSI_synth/synth1034/masks/synth_202_00046.png
+BUSI_synth/synth1034/images/synth_202_00047.png	BUSI_synth/synth1034/masks/synth_202_00047.png
+BUSI_synth/synth1034/images/synth_202_00048.png	BUSI_synth/synth1034/masks/synth_202_00048.png
+BUSI_synth/synth1034/images/synth_202_00049.png	BUSI_synth/synth1034/masks/synth_202_00049.png
+BUSI_synth/synth1034/images/synth_202_00050.png	BUSI_synth/synth1034/masks/synth_202_00050.png
+BUSI_synth/synth1034/images/synth_202_00051.png	BUSI_synth/synth1034/masks/synth_202_00051.png
+BUSI_synth/synth1034/images/synth_202_00052.png	BUSI_synth/synth1034/masks/synth_202_00052.png
+BUSI_synth/synth1034/images/synth_202_00053.png	BUSI_synth/synth1034/masks/synth_202_00053.png
+BUSI_synth/synth1034/images/synth_202_00054.png	BUSI_synth/synth1034/masks/synth_202_00054.png
+BUSI_synth/synth1034/images/synth_202_00055.png	BUSI_synth/synth1034/masks/synth_202_00055.png
+BUSI_synth/synth1034/images/synth_202_00056.png	BUSI_synth/synth1034/masks/synth_202_00056.png
+BUSI_synth/synth1034/images/synth_202_00057.png	BUSI_synth/synth1034/masks/synth_202_00057.png
+BUSI_synth/synth1034/images/synth_202_00058.png	BUSI_synth/synth1034/masks/synth_202_00058.png
+BUSI_synth/synth1034/images/synth_202_00059.png	BUSI_synth/synth1034/masks/synth_202_00059.png
+BUSI_synth/synth1034/images/synth_202_00060.png	BUSI_synth/synth1034/masks/synth_202_00060.png
+BUSI_synth/synth1034/images/synth_202_00061.png	BUSI_synth/synth1034/masks/synth_202_00061.png
+BUSI_synth/synth1034/images/synth_202_00062.png	BUSI_synth/synth1034/masks/synth_202_00062.png
+BUSI_synth/synth1034/images/synth_202_00063.png	BUSI_synth/synth1034/masks/synth_202_00063.png
+BUSI_synth/synth1034/images/synth_202_00064.png	BUSI_synth/synth1034/masks/synth_202_00064.png
+BUSI_synth/synth1034/images/synth_202_00065.png	BUSI_synth/synth1034/masks/synth_202_00065.png
+BUSI_synth/synth1034/images/synth_202_00066.png	BUSI_synth/synth1034/masks/synth_202_00066.png
+BUSI_synth/synth1034/images/synth_202_00067.png	BUSI_synth/synth1034/masks/synth_202_00067.png
+BUSI_synth/synth1034/images/synth_202_00068.png	BUSI_synth/synth1034/masks/synth_202_00068.png
+BUSI_synth/synth1034/images/synth_202_00069.png	BUSI_synth/synth1034/masks/synth_202_00069.png
+BUSI_synth/synth1034/images/synth_202_00070.png	BUSI_synth/synth1034/masks/synth_202_00070.png
+BUSI_synth/synth1034/images/synth_202_00071.png	BUSI_synth/synth1034/masks/synth_202_00071.png
+BUSI_synth/synth1034/images/synth_202_00072.png	BUSI_synth/synth1034/masks/synth_202_00072.png
+BUSI_synth/synth1034/images/synth_202_00073.png	BUSI_synth/synth1034/masks/synth_202_00073.png
+BUSI_synth/synth1034/images/synth_202_00074.png	BUSI_synth/synth1034/masks/synth_202_00074.png
+BUSI_synth/synth1034/images/synth_202_00075.png	BUSI_synth/synth1034/masks/synth_202_00075.png
+BUSI_synth/synth1034/images/synth_202_00076.png	BUSI_synth/synth1034/masks/synth_202_00076.png
+BUSI_synth/synth1034/images/synth_202_00077.png	BUSI_synth/synth1034/masks/synth_202_00077.png
+BUSI_synth/synth1034/images/synth_202_00078.png	BUSI_synth/synth1034/masks/synth_202_00078.png
+BUSI_synth/synth1034/images/synth_202_00079.png	BUSI_synth/synth1034/masks/synth_202_00079.png
+BUSI_synth/synth1034/images/synth_202_00080.png	BUSI_synth/synth1034/masks/synth_202_00080.png
+BUSI_synth/synth1034/images/synth_202_00081.png	BUSI_synth/synth1034/masks/synth_202_00081.png
+BUSI_synth/synth1034/images/synth_202_00082.png	BUSI_synth/synth1034/masks/synth_202_00082.png
+BUSI_synth/synth1034/images/synth_202_00083.png	BUSI_synth/synth1034/masks/synth_202_00083.png
+BUSI_synth/synth1034/images/synth_202_00084.png	BUSI_synth/synth1034/masks/synth_202_00084.png
+BUSI_synth/synth1034/images/synth_202_00085.png	BUSI_synth/synth1034/masks/synth_202_00085.png
+BUSI_synth/synth1034/images/synth_202_00086.png	BUSI_synth/synth1034/masks/synth_202_00086.png
+BUSI_synth/synth1034/images/synth_202_00087.png	BUSI_synth/synth1034/masks/synth_202_00087.png
+BUSI_synth/synth1034/images/synth_202_00088.png	BUSI_synth/synth1034/masks/synth_202_00088.png
+BUSI_synth/synth1034/images/synth_202_00089.png	BUSI_synth/synth1034/masks/synth_202_00089.png
+BUSI_synth/synth1034/images/synth_202_00090.png	BUSI_synth/synth1034/masks/synth_202_00090.png
+BUSI_synth/synth1034/images/synth_202_00091.png	BUSI_synth/synth1034/masks/synth_202_00091.png
+BUSI_synth/synth1034/images/synth_202_00092.png	BUSI_synth/synth1034/masks/synth_202_00092.png
+BUSI_synth/synth1034/images/synth_202_00093.png	BUSI_synth/synth1034/masks/synth_202_00093.png
+BUSI_synth/synth1034/images/synth_202_00094.png	BUSI_synth/synth1034/masks/synth_202_00094.png
+BUSI_synth/synth1034/images/synth_202_00095.png	BUSI_synth/synth1034/masks/synth_202_00095.png
+BUSI_synth/synth1034/images/synth_202_00096.png	BUSI_synth/synth1034/masks/synth_202_00096.png
+BUSI_synth/synth1034/images/synth_202_00097.png	BUSI_synth/synth1034/masks/synth_202_00097.png
+BUSI_synth/synth1034/images/synth_202_00098.png	BUSI_synth/synth1034/masks/synth_202_00098.png
+BUSI_synth/synth1034/images/synth_202_00099.png	BUSI_synth/synth1034/masks/synth_202_00099.png
+BUSI_synth/synth1034/images/synth_202_00100.png	BUSI_synth/synth1034/masks/synth_202_00100.png
+BUSI_synth/synth1034/images/synth_202_00101.png	BUSI_synth/synth1034/masks/synth_202_00101.png
+BUSI_synth/synth1034/images/synth_202_00102.png	BUSI_synth/synth1034/masks/synth_202_00102.png
+BUSI_synth/synth1034/images/synth_202_00103.png	BUSI_synth/synth1034/masks/synth_202_00103.png
+BUSI_synth/synth1034/images/synth_202_00104.png	BUSI_synth/synth1034/masks/synth_202_00104.png
+BUSI_synth/synth1034/images/synth_202_00105.png	BUSI_synth/synth1034/masks/synth_202_00105.png
+BUSI_synth/synth1034/images/synth_202_00106.png	BUSI_synth/synth1034/masks/synth_202_00106.png
+BUSI_synth/synth1034/images/synth_202_00107.png	BUSI_synth/synth1034/masks/synth_202_00107.png
+BUSI_synth/synth1034/images/synth_202_00108.png	BUSI_synth/synth1034/masks/synth_202_00108.png
+BUSI_synth/synth1034/images/synth_202_00109.png	BUSI_synth/synth1034/masks/synth_202_00109.png
+BUSI_synth/synth1034/images/synth_202_00110.png	BUSI_synth/synth1034/masks/synth_202_00110.png
+BUSI_synth/synth1034/images/synth_202_00111.png	BUSI_synth/synth1034/masks/synth_202_00111.png
+BUSI_synth/synth1034/images/synth_202_00112.png	BUSI_synth/synth1034/masks/synth_202_00112.png
+BUSI_synth/synth1034/images/synth_202_00113.png	BUSI_synth/synth1034/masks/synth_202_00113.png
+BUSI_synth/synth1034/images/synth_202_00114.png	BUSI_synth/synth1034/masks/synth_202_00114.png
+BUSI_synth/synth1034/images/synth_202_00115.png	BUSI_synth/synth1034/masks/synth_202_00115.png
+BUSI_synth/synth1034/images/synth_202_00116.png	BUSI_synth/synth1034/masks/synth_202_00116.png
+BUSI_synth/synth1034/images/synth_202_00117.png	BUSI_synth/synth1034/masks/synth_202_00117.png
+BUSI_synth/synth1034/images/synth_202_00118.png	BUSI_synth/synth1034/masks/synth_202_00118.png
+BUSI_synth/synth1034/images/synth_202_00119.png	BUSI_synth/synth1034/masks/synth_202_00119.png
+BUSI_synth/synth1034/images/synth_202_00120.png	BUSI_synth/synth1034/masks/synth_202_00120.png
+BUSI_synth/synth1034/images/synth_202_00121.png	BUSI_synth/synth1034/masks/synth_202_00121.png
+BUSI_synth/synth1034/images/synth_202_00122.png	BUSI_synth/synth1034/masks/synth_202_00122.png
+BUSI_synth/synth1034/images/synth_202_00123.png	BUSI_synth/synth1034/masks/synth_202_00123.png
+BUSI_synth/synth1034/images/synth_202_00124.png	BUSI_synth/synth1034/masks/synth_202_00124.png
+BUSI_synth/synth1034/images/synth_202_00125.png	BUSI_synth/synth1034/masks/synth_202_00125.png
+BUSI_synth/synth1034/images/synth_202_00126.png	BUSI_synth/synth1034/masks/synth_202_00126.png
+BUSI_synth/synth1034/images/synth_202_00127.png	BUSI_synth/synth1034/masks/synth_202_00127.png
+BUSI_synth/synth1034/images/synth_202_00128.png	BUSI_synth/synth1034/masks/synth_202_00128.png
+BUSI_synth/synth1034/images/synth_202_00129.png	BUSI_synth/synth1034/masks/synth_202_00129.png
+BUSI_synth/synth1034/images/synth_202_00130.png	BUSI_synth/synth1034/masks/synth_202_00130.png
+BUSI_synth/synth1034/images/synth_202_00131.png	BUSI_synth/synth1034/masks/synth_202_00131.png
+BUSI_synth/synth1034/images/synth_202_00132.png	BUSI_synth/synth1034/masks/synth_202_00132.png
+BUSI_synth/synth1034/images/synth_202_00133.png	BUSI_synth/synth1034/masks/synth_202_00133.png
+BUSI_synth/synth1034/images/synth_202_00134.png	BUSI_synth/synth1034/masks/synth_202_00134.png
+BUSI_synth/synth1034/images/synth_202_00135.png	BUSI_synth/synth1034/masks/synth_202_00135.png
+BUSI_synth/synth1034/images/synth_202_00136.png	BUSI_synth/synth1034/masks/synth_202_00136.png
+BUSI_synth/synth1034/images/synth_202_00137.png	BUSI_synth/synth1034/masks/synth_202_00137.png
+BUSI_synth/synth1034/images/synth_202_00138.png	BUSI_synth/synth1034/masks/synth_202_00138.png
+BUSI_synth/synth1034/images/synth_202_00139.png	BUSI_synth/synth1034/masks/synth_202_00139.png
+BUSI_synth/synth1034/images/synth_202_00140.png	BUSI_synth/synth1034/masks/synth_202_00140.png
+BUSI_synth/synth1034/images/synth_202_00141.png	BUSI_synth/synth1034/masks/synth_202_00141.png
+BUSI_synth/synth1034/images/synth_202_00142.png	BUSI_synth/synth1034/masks/synth_202_00142.png
+BUSI_synth/synth1034/images/synth_202_00143.png	BUSI_synth/synth1034/masks/synth_202_00143.png
+BUSI_synth/synth1034/images/synth_202_00144.png	BUSI_synth/synth1034/masks/synth_202_00144.png
+BUSI_synth/synth1034/images/synth_202_00145.png	BUSI_synth/synth1034/masks/synth_202_00145.png
+BUSI_synth/synth1034/images/synth_202_00146.png	BUSI_synth/synth1034/masks/synth_202_00146.png
+BUSI_synth/synth1034/images/synth_202_00147.png	BUSI_synth/synth1034/masks/synth_202_00147.png
+BUSI_synth/synth1034/images/synth_202_00148.png	BUSI_synth/synth1034/masks/synth_202_00148.png
+BUSI_synth/synth1034/images/synth_202_00149.png	BUSI_synth/synth1034/masks/synth_202_00149.png
+BUSI_synth/synth1034/images/synth_202_00150.png	BUSI_synth/synth1034/masks/synth_202_00150.png
+BUSI_synth/synth1034/images/synth_202_00151.png	BUSI_synth/synth1034/masks/synth_202_00151.png
+BUSI_synth/synth1034/images/synth_202_00152.png	BUSI_synth/synth1034/masks/synth_202_00152.png
+BUSI_synth/synth1034/images/synth_202_00153.png	BUSI_synth/synth1034/masks/synth_202_00153.png
+BUSI_synth/synth1034/images/synth_202_00154.png	BUSI_synth/synth1034/masks/synth_202_00154.png
+BUSI_synth/synth1034/images/synth_202_00155.png	BUSI_synth/synth1034/masks/synth_202_00155.png
+BUSI_synth/synth1034/images/synth_202_00156.png	BUSI_synth/synth1034/masks/synth_202_00156.png
+BUSI_synth/synth1034/images/synth_202_00157.png	BUSI_synth/synth1034/masks/synth_202_00157.png
+BUSI_synth/synth1034/images/synth_202_00158.png	BUSI_synth/synth1034/masks/synth_202_00158.png
+BUSI_synth/synth1034/images/synth_202_00159.png	BUSI_synth/synth1034/masks/synth_202_00159.png
+BUSI_synth/synth1034/images/synth_202_00160.png	BUSI_synth/synth1034/masks/synth_202_00160.png
+BUSI_synth/synth1034/images/synth_202_00161.png	BUSI_synth/synth1034/masks/synth_202_00161.png
+BUSI_synth/synth1034/images/synth_202_00162.png	BUSI_synth/synth1034/masks/synth_202_00162.png
+BUSI_synth/synth1034/images/synth_202_00163.png	BUSI_synth/synth1034/masks/synth_202_00163.png
+BUSI_synth/synth1034/images/synth_202_00164.png	BUSI_synth/synth1034/masks/synth_202_00164.png
+BUSI_synth/synth1034/images/synth_202_00165.png	BUSI_synth/synth1034/masks/synth_202_00165.png
+BUSI_synth/synth1034/images/synth_202_00166.png	BUSI_synth/synth1034/masks/synth_202_00166.png
+BUSI_synth/synth1034/images/synth_202_00167.png	BUSI_synth/synth1034/masks/synth_202_00167.png
+BUSI_synth/synth1034/images/synth_202_00168.png	BUSI_synth/synth1034/masks/synth_202_00168.png
+BUSI_synth/synth1034/images/synth_202_00169.png	BUSI_synth/synth1034/masks/synth_202_00169.png
+BUSI_synth/synth1034/images/synth_202_00170.png	BUSI_synth/synth1034/masks/synth_202_00170.png
+BUSI_synth/synth1034/images/synth_202_00171.png	BUSI_synth/synth1034/masks/synth_202_00171.png
+BUSI_synth/synth1034/images/synth_202_00172.png	BUSI_synth/synth1034/masks/synth_202_00172.png
+BUSI_synth/synth1034/images/synth_202_00173.png	BUSI_synth/synth1034/masks/synth_202_00173.png
+BUSI_synth/synth1034/images/synth_202_00174.png	BUSI_synth/synth1034/masks/synth_202_00174.png
+BUSI_synth/synth1034/images/synth_202_00175.png	BUSI_synth/synth1034/masks/synth_202_00175.png
+BUSI_synth/synth1034/images/synth_202_00176.png	BUSI_synth/synth1034/masks/synth_202_00176.png
+BUSI_synth/synth1034/images/synth_202_00177.png	BUSI_synth/synth1034/masks/synth_202_00177.png
+BUSI_synth/synth1034/images/synth_202_00178.png	BUSI_synth/synth1034/masks/synth_202_00178.png
+BUSI_synth/synth1034/images/synth_202_00179.png	BUSI_synth/synth1034/masks/synth_202_00179.png
+BUSI_synth/synth1034/images/synth_202_00180.png	BUSI_synth/synth1034/masks/synth_202_00180.png
+BUSI_synth/synth1034/images/synth_202_00181.png	BUSI_synth/synth1034/masks/synth_202_00181.png
+BUSI_synth/synth1034/images/synth_202_00182.png	BUSI_synth/synth1034/masks/synth_202_00182.png
+BUSI_synth/synth1034/images/synth_202_00183.png	BUSI_synth/synth1034/masks/synth_202_00183.png
+BUSI_synth/synth1034/images/synth_202_00184.png	BUSI_synth/synth1034/masks/synth_202_00184.png
+BUSI_synth/synth1034/images/synth_202_00185.png	BUSI_synth/synth1034/masks/synth_202_00185.png
+BUSI_synth/synth1034/images/synth_202_00186.png	BUSI_synth/synth1034/masks/synth_202_00186.png
+BUSI_synth/synth1034/images/synth_202_00187.png	BUSI_synth/synth1034/masks/synth_202_00187.png
+BUSI_synth/synth1034/images/synth_202_00188.png	BUSI_synth/synth1034/masks/synth_202_00188.png
+BUSI_synth/synth1034/images/synth_202_00189.png	BUSI_synth/synth1034/masks/synth_202_00189.png
+BUSI_synth/synth1034/images/synth_202_00190.png	BUSI_synth/synth1034/masks/synth_202_00190.png
+BUSI_synth/synth1034/images/synth_202_00191.png	BUSI_synth/synth1034/masks/synth_202_00191.png
+BUSI_synth/synth1034/images/synth_202_00192.png	BUSI_synth/synth1034/masks/synth_202_00192.png
+BUSI_synth/synth1034/images/synth_202_00193.png	BUSI_synth/synth1034/masks/synth_202_00193.png
+BUSI_synth/synth1034/images/synth_202_00194.png	BUSI_synth/synth1034/masks/synth_202_00194.png
+BUSI_synth/synth1034/images/synth_202_00195.png	BUSI_synth/synth1034/masks/synth_202_00195.png
+BUSI_synth/synth1034/images/synth_202_00196.png	BUSI_synth/synth1034/masks/synth_202_00196.png
+BUSI_synth/synth1034/images/synth_202_00197.png	BUSI_synth/synth1034/masks/synth_202_00197.png
+BUSI_synth/synth1034/images/synth_202_00198.png	BUSI_synth/synth1034/masks/synth_202_00198.png
+BUSI_synth/synth1034/images/synth_202_00199.png	BUSI_synth/synth1034/masks/synth_202_00199.png
+BUSI_synth/synth1034/images/synth_202_00200.png	BUSI_synth/synth1034/masks/synth_202_00200.png
+BUSI_synth/synth1034/images/synth_202_00201.png	BUSI_synth/synth1034/masks/synth_202_00201.png
+BUSI_synth/synth1034/images/synth_202_00202.png	BUSI_synth/synth1034/masks/synth_202_00202.png
+BUSI_synth/synth1034/images/synth_202_00203.png	BUSI_synth/synth1034/masks/synth_202_00203.png
+BUSI_synth/synth1034/images/synth_202_00204.png	BUSI_synth/synth1034/masks/synth_202_00204.png
+BUSI_synth/synth1034/images/synth_202_00205.png	BUSI_synth/synth1034/masks/synth_202_00205.png
+BUSI_synth/synth1034/images/synth_202_00206.png	BUSI_synth/synth1034/masks/synth_202_00206.png
+BUSI_synth/synth1034/images/synth_202_00207.png	BUSI_synth/synth1034/masks/synth_202_00207.png
+BUSI_synth/synth1034/images/synth_202_00208.png	BUSI_synth/synth1034/masks/synth_202_00208.png
+BUSI_synth/synth1034/images/synth_202_00209.png	BUSI_synth/synth1034/masks/synth_202_00209.png
+BUSI_synth/synth1034/images/synth_202_00210.png	BUSI_synth/synth1034/masks/synth_202_00210.png
+BUSI_synth/synth1034/images/synth_202_00211.png	BUSI_synth/synth1034/masks/synth_202_00211.png
+BUSI_synth/synth1034/images/synth_202_00212.png	BUSI_synth/synth1034/masks/synth_202_00212.png
+BUSI_synth/synth1034/images/synth_202_00213.png	BUSI_synth/synth1034/masks/synth_202_00213.png
+BUSI_synth/synth1034/images/synth_202_00214.png	BUSI_synth/synth1034/masks/synth_202_00214.png
+BUSI_synth/synth1034/images/synth_202_00215.png	BUSI_synth/synth1034/masks/synth_202_00215.png
+BUSI_synth/synth1034/images/synth_202_00216.png	BUSI_synth/synth1034/masks/synth_202_00216.png
+BUSI_synth/synth1034/images/synth_202_00217.png	BUSI_synth/synth1034/masks/synth_202_00217.png
+BUSI_synth/synth1034/images/synth_202_00218.png	BUSI_synth/synth1034/masks/synth_202_00218.png
+BUSI_synth/synth1034/images/synth_202_00219.png	BUSI_synth/synth1034/masks/synth_202_00219.png
+BUSI_synth/synth1034/images/synth_202_00220.png	BUSI_synth/synth1034/masks/synth_202_00220.png
+BUSI_synth/synth1034/images/synth_202_00221.png	BUSI_synth/synth1034/masks/synth_202_00221.png
+BUSI_synth/synth1034/images/synth_202_00222.png	BUSI_synth/synth1034/masks/synth_202_00222.png
+BUSI_synth/synth1034/images/synth_202_00223.png	BUSI_synth/synth1034/masks/synth_202_00223.png
+BUSI_synth/synth1034/images/synth_202_00224.png	BUSI_synth/synth1034/masks/synth_202_00224.png
+BUSI_synth/synth1034/images/synth_202_00225.png	BUSI_synth/synth1034/masks/synth_202_00225.png
+BUSI_synth/synth1034/images/synth_202_00226.png	BUSI_synth/synth1034/masks/synth_202_00226.png
+BUSI_synth/synth1034/images/synth_202_00227.png	BUSI_synth/synth1034/masks/synth_202_00227.png
+BUSI_synth/synth1034/images/synth_202_00228.png	BUSI_synth/synth1034/masks/synth_202_00228.png
+BUSI_synth/synth1034/images/synth_202_00229.png	BUSI_synth/synth1034/masks/synth_202_00229.png
+BUSI_synth/synth1034/images/synth_202_00230.png	BUSI_synth/synth1034/masks/synth_202_00230.png
+BUSI_synth/synth1034/images/synth_202_00231.png	BUSI_synth/synth1034/masks/synth_202_00231.png
+BUSI_synth/synth1034/images/synth_202_00232.png	BUSI_synth/synth1034/masks/synth_202_00232.png
+BUSI_synth/synth1034/images/synth_202_00233.png	BUSI_synth/synth1034/masks/synth_202_00233.png
+BUSI_synth/synth1034/images/synth_202_00234.png	BUSI_synth/synth1034/masks/synth_202_00234.png
+BUSI_synth/synth1034/images/synth_202_00235.png	BUSI_synth/synth1034/masks/synth_202_00235.png
+BUSI_synth/synth1034/images/synth_202_00236.png	BUSI_synth/synth1034/masks/synth_202_00236.png
+BUSI_synth/synth1034/images/synth_202_00237.png	BUSI_synth/synth1034/masks/synth_202_00237.png
+BUSI_synth/synth1034/images/synth_202_00238.png	BUSI_synth/synth1034/masks/synth_202_00238.png
+BUSI_synth/synth1034/images/synth_202_00239.png	BUSI_synth/synth1034/masks/synth_202_00239.png
+BUSI_synth/synth1034/images/synth_202_00240.png	BUSI_synth/synth1034/masks/synth_202_00240.png
+BUSI_synth/synth1034/images/synth_202_00241.png	BUSI_synth/synth1034/masks/synth_202_00241.png
+BUSI_synth/synth1034/images/synth_202_00242.png	BUSI_synth/synth1034/masks/synth_202_00242.png
+BUSI_synth/synth1034/images/synth_202_00243.png	BUSI_synth/synth1034/masks/synth_202_00243.png
+BUSI_synth/synth1034/images/synth_202_00244.png	BUSI_synth/synth1034/masks/synth_202_00244.png
+BUSI_synth/synth1034/images/synth_202_00245.png	BUSI_synth/synth1034/masks/synth_202_00245.png
+BUSI_synth/synth1034/images/synth_202_00246.png	BUSI_synth/synth1034/masks/synth_202_00246.png
+BUSI_synth/synth1034/images/synth_202_00247.png	BUSI_synth/synth1034/masks/synth_202_00247.png
+BUSI_synth/synth1034/images/synth_202_00248.png	BUSI_synth/synth1034/masks/synth_202_00248.png
+BUSI_synth/synth1034/images/synth_202_00249.png	BUSI_synth/synth1034/masks/synth_202_00249.png
+BUSI_synth/synth1034/images/synth_202_00250.png	BUSI_synth/synth1034/masks/synth_202_00250.png
+BUSI_synth/synth1034/images/synth_202_00251.png	BUSI_synth/synth1034/masks/synth_202_00251.png
+BUSI_synth/synth1034/images/synth_202_00252.png	BUSI_synth/synth1034/masks/synth_202_00252.png
+BUSI_synth/synth1034/images/synth_202_00253.png	BUSI_synth/synth1034/masks/synth_202_00253.png
+BUSI_synth/synth1034/images/synth_202_00254.png	BUSI_synth/synth1034/masks/synth_202_00254.png
+BUSI_synth/synth1034/images/synth_202_00255.png	BUSI_synth/synth1034/masks/synth_202_00255.png
+BUSI_synth/synth1034/images/synth_202_00256.png	BUSI_synth/synth1034/masks/synth_202_00256.png
+BUSI_synth/synth1034/images/synth_202_00257.png	BUSI_synth/synth1034/masks/synth_202_00257.png
+BUSI_synth/synth1034/images/synth_202_00258.png	BUSI_synth/synth1034/masks/synth_202_00258.png
+BUSI_synth/synth1034/images/synth_202_00259.png	BUSI_synth/synth1034/masks/synth_202_00259.png
+BUSI_synth/synth1034/images/synth_202_00260.png	BUSI_synth/synth1034/masks/synth_202_00260.png
+BUSI_synth/synth1034/images/synth_202_00261.png	BUSI_synth/synth1034/masks/synth_202_00261.png
+BUSI_synth/synth1034/images/synth_202_00262.png	BUSI_synth/synth1034/masks/synth_202_00262.png
+BUSI_synth/synth1034/images/synth_202_00263.png	BUSI_synth/synth1034/masks/synth_202_00263.png
+BUSI_synth/synth1034/images/synth_202_00264.png	BUSI_synth/synth1034/masks/synth_202_00264.png
+BUSI_synth/synth1034/images/synth_202_00265.png	BUSI_synth/synth1034/masks/synth_202_00265.png
+BUSI_synth/synth1034/images/synth_202_00266.png	BUSI_synth/synth1034/masks/synth_202_00266.png
+BUSI_synth/synth1034/images/synth_202_00267.png	BUSI_synth/synth1034/masks/synth_202_00267.png
+BUSI_synth/synth1034/images/synth_202_00268.png	BUSI_synth/synth1034/masks/synth_202_00268.png
+BUSI_synth/synth1034/images/synth_202_00269.png	BUSI_synth/synth1034/masks/synth_202_00269.png
+BUSI_synth/synth1034/images/synth_202_00270.png	BUSI_synth/synth1034/masks/synth_202_00270.png
+BUSI_synth/synth1034/images/synth_202_00271.png	BUSI_synth/synth1034/masks/synth_202_00271.png
+BUSI_synth/synth1034/images/synth_202_00272.png	BUSI_synth/synth1034/masks/synth_202_00272.png
+BUSI_synth/synth1034/images/synth_202_00273.png	BUSI_synth/synth1034/masks/synth_202_00273.png
+BUSI_synth/synth1034/images/synth_202_00274.png	BUSI_synth/synth1034/masks/synth_202_00274.png
+BUSI_synth/synth1034/images/synth_202_00275.png	BUSI_synth/synth1034/masks/synth_202_00275.png
+BUSI_synth/synth1034/images/synth_202_00276.png	BUSI_synth/synth1034/masks/synth_202_00276.png
+BUSI_synth/synth1034/images/synth_202_00277.png	BUSI_synth/synth1034/masks/synth_202_00277.png
+BUSI_synth/synth1034/images/synth_202_00278.png	BUSI_synth/synth1034/masks/synth_202_00278.png
+BUSI_synth/synth1034/images/synth_202_00279.png	BUSI_synth/synth1034/masks/synth_202_00279.png
+BUSI_synth/synth1034/images/synth_202_00280.png	BUSI_synth/synth1034/masks/synth_202_00280.png
+BUSI_synth/synth1034/images/synth_202_00281.png	BUSI_synth/synth1034/masks/synth_202_00281.png
+BUSI_synth/synth1034/images/synth_202_00282.png	BUSI_synth/synth1034/masks/synth_202_00282.png
+BUSI_synth/synth1034/images/synth_202_00283.png	BUSI_synth/synth1034/masks/synth_202_00283.png
+BUSI_synth/synth1034/images/synth_202_00284.png	BUSI_synth/synth1034/masks/synth_202_00284.png
+BUSI_synth/synth1034/images/synth_202_00285.png	BUSI_synth/synth1034/masks/synth_202_00285.png
+BUSI_synth/synth1034/images/synth_202_00286.png	BUSI_synth/synth1034/masks/synth_202_00286.png
+BUSI_synth/synth1034/images/synth_202_00287.png	BUSI_synth/synth1034/masks/synth_202_00287.png
+BUSI_synth/synth1034/images/synth_202_00288.png	BUSI_synth/synth1034/masks/synth_202_00288.png
+BUSI_synth/synth1034/images/synth_202_00289.png	BUSI_synth/synth1034/masks/synth_202_00289.png
+BUSI_synth/synth1034/images/synth_202_00290.png	BUSI_synth/synth1034/masks/synth_202_00290.png
+BUSI_synth/synth1034/images/synth_202_00291.png	BUSI_synth/synth1034/masks/synth_202_00291.png
+BUSI_synth/synth1034/images/synth_202_00292.png	BUSI_synth/synth1034/masks/synth_202_00292.png
+BUSI_synth/synth1034/images/synth_202_00293.png	BUSI_synth/synth1034/masks/synth_202_00293.png
+BUSI_synth/synth1034/images/synth_202_00294.png	BUSI_synth/synth1034/masks/synth_202_00294.png
+BUSI_synth/synth1034/images/synth_202_00295.png	BUSI_synth/synth1034/masks/synth_202_00295.png
+BUSI_synth/synth1034/images/synth_202_00296.png	BUSI_synth/synth1034/masks/synth_202_00296.png
+BUSI_synth/synth1034/images/synth_202_00297.png	BUSI_synth/synth1034/masks/synth_202_00297.png
+BUSI_synth/synth1034/images/synth_202_00298.png	BUSI_synth/synth1034/masks/synth_202_00298.png
+BUSI_synth/synth1034/images/synth_202_00299.png	BUSI_synth/synth1034/masks/synth_202_00299.png
+BUSI_synth/synth1034/images/synth_202_00300.png	BUSI_synth/synth1034/masks/synth_202_00300.png
+BUSI_synth/synth1034/images/synth_202_00301.png	BUSI_synth/synth1034/masks/synth_202_00301.png
+BUSI_synth/synth1034/images/synth_202_00302.png	BUSI_synth/synth1034/masks/synth_202_00302.png
+BUSI_synth/synth1034/images/synth_202_00303.png	BUSI_synth/synth1034/masks/synth_202_00303.png
+BUSI_synth/synth1034/images/synth_202_00304.png	BUSI_synth/synth1034/masks/synth_202_00304.png
+BUSI_synth/synth1034/images/synth_202_00305.png	BUSI_synth/synth1034/masks/synth_202_00305.png
+BUSI_synth/synth1034/images/synth_202_00306.png	BUSI_synth/synth1034/masks/synth_202_00306.png
+BUSI_synth/synth1034/images/synth_202_00307.png	BUSI_synth/synth1034/masks/synth_202_00307.png
+BUSI_synth/synth1034/images/synth_202_00308.png	BUSI_synth/synth1034/masks/synth_202_00308.png
+BUSI_synth/synth1034/images/synth_202_00309.png	BUSI_synth/synth1034/masks/synth_202_00309.png
+BUSI_synth/synth1034/images/synth_202_00310.png	BUSI_synth/synth1034/masks/synth_202_00310.png
+BUSI_synth/synth1034/images/synth_202_00311.png	BUSI_synth/synth1034/masks/synth_202_00311.png
+BUSI_synth/synth1034/images/synth_202_00312.png	BUSI_synth/synth1034/masks/synth_202_00312.png
+BUSI_synth/synth1034/images/synth_202_00313.png	BUSI_synth/synth1034/masks/synth_202_00313.png
+BUSI_synth/synth1034/images/synth_202_00314.png	BUSI_synth/synth1034/masks/synth_202_00314.png
+BUSI_synth/synth1034/images/synth_202_00315.png	BUSI_synth/synth1034/masks/synth_202_00315.png
+BUSI_synth/synth1034/images/synth_202_00316.png	BUSI_synth/synth1034/masks/synth_202_00316.png
+BUSI_synth/synth1034/images/synth_202_00317.png	BUSI_synth/synth1034/masks/synth_202_00317.png
+BUSI_synth/synth1034/images/synth_202_00318.png	BUSI_synth/synth1034/masks/synth_202_00318.png
+BUSI_synth/synth1034/images/synth_202_00319.png	BUSI_synth/synth1034/masks/synth_202_00319.png
+BUSI_synth/synth1034/images/synth_202_00320.png	BUSI_synth/synth1034/masks/synth_202_00320.png
+BUSI_synth/synth1034/images/synth_202_00321.png	BUSI_synth/synth1034/masks/synth_202_00321.png
+BUSI_synth/synth1034/images/synth_202_00322.png	BUSI_synth/synth1034/masks/synth_202_00322.png
+BUSI_synth/synth1034/images/synth_202_00323.png	BUSI_synth/synth1034/masks/synth_202_00323.png
+BUSI_synth/synth1034/images/synth_202_00324.png	BUSI_synth/synth1034/masks/synth_202_00324.png
+BUSI_synth/synth1034/images/synth_202_00325.png	BUSI_synth/synth1034/masks/synth_202_00325.png
+BUSI_synth/synth1034/images/synth_202_00326.png	BUSI_synth/synth1034/masks/synth_202_00326.png
+BUSI_synth/synth1034/images/synth_202_00327.png	BUSI_synth/synth1034/masks/synth_202_00327.png
+BUSI_synth/synth1034/images/synth_202_00328.png	BUSI_synth/synth1034/masks/synth_202_00328.png
+BUSI_synth/synth1034/images/synth_202_00329.png	BUSI_synth/synth1034/masks/synth_202_00329.png
+BUSI_synth/synth1034/images/synth_202_00330.png	BUSI_synth/synth1034/masks/synth_202_00330.png
+BUSI_synth/synth1034/images/synth_202_00331.png	BUSI_synth/synth1034/masks/synth_202_00331.png
+BUSI_synth/synth1034/images/synth_202_00332.png	BUSI_synth/synth1034/masks/synth_202_00332.png
+BUSI_synth/synth1034/images/synth_202_00333.png	BUSI_synth/synth1034/masks/synth_202_00333.png
+BUSI_synth/synth1034/images/synth_202_00334.png	BUSI_synth/synth1034/masks/synth_202_00334.png
+BUSI_synth/synth1034/images/synth_202_00335.png	BUSI_synth/synth1034/masks/synth_202_00335.png
+BUSI_synth/synth1034/images/synth_202_00336.png	BUSI_synth/synth1034/masks/synth_202_00336.png
+BUSI_synth/synth1034/images/synth_202_00337.png	BUSI_synth/synth1034/masks/synth_202_00337.png
+BUSI_synth/synth1034/images/synth_202_00338.png	BUSI_synth/synth1034/masks/synth_202_00338.png
+BUSI_synth/synth1034/images/synth_202_00339.png	BUSI_synth/synth1034/masks/synth_202_00339.png
+BUSI_synth/synth1034/images/synth_202_00340.png	BUSI_synth/synth1034/masks/synth_202_00340.png
+BUSI_synth/synth1034/images/synth_202_00341.png	BUSI_synth/synth1034/masks/synth_202_00341.png
+BUSI_synth/synth1034/images/synth_202_00342.png	BUSI_synth/synth1034/masks/synth_202_00342.png
+BUSI_synth/synth1034/images/synth_202_00343.png	BUSI_synth/synth1034/masks/synth_202_00343.png
+BUSI_synth/synth1034/images/synth_202_00344.png	BUSI_synth/synth1034/masks/synth_202_00344.png
+BUSI_synth/synth1034/images/synth_202_00345.png	BUSI_synth/synth1034/masks/synth_202_00345.png
+BUSI_synth/synth1034/images/synth_202_00346.png	BUSI_synth/synth1034/masks/synth_202_00346.png
+BUSI_synth/synth1034/images/synth_202_00347.png	BUSI_synth/synth1034/masks/synth_202_00347.png
+BUSI_synth/synth1034/images/synth_202_00348.png	BUSI_synth/synth1034/masks/synth_202_00348.png
+BUSI_synth/synth1034/images/synth_202_00349.png	BUSI_synth/synth1034/masks/synth_202_00349.png
+BUSI_synth/synth1034/images/synth_202_00350.png	BUSI_synth/synth1034/masks/synth_202_00350.png
+BUSI_synth/synth1034/images/synth_202_00351.png	BUSI_synth/synth1034/masks/synth_202_00351.png
+BUSI_synth/synth1034/images/synth_202_00352.png	BUSI_synth/synth1034/masks/synth_202_00352.png
+BUSI_synth/synth1034/images/synth_202_00353.png	BUSI_synth/synth1034/masks/synth_202_00353.png
+BUSI_synth/synth1034/images/synth_202_00354.png	BUSI_synth/synth1034/masks/synth_202_00354.png
+BUSI_synth/synth1034/images/synth_202_00355.png	BUSI_synth/synth1034/masks/synth_202_00355.png
+BUSI_synth/synth1034/images/synth_202_00356.png	BUSI_synth/synth1034/masks/synth_202_00356.png
+BUSI_synth/synth1034/images/synth_202_00357.png	BUSI_synth/synth1034/masks/synth_202_00357.png
+BUSI_synth/synth1034/images/synth_202_00358.png	BUSI_synth/synth1034/masks/synth_202_00358.png
+BUSI_synth/synth1034/images/synth_202_00359.png	BUSI_synth/synth1034/masks/synth_202_00359.png
+BUSI_synth/synth1034/images/synth_202_00360.png	BUSI_synth/synth1034/masks/synth_202_00360.png
+BUSI_synth/synth1034/images/synth_202_00361.png	BUSI_synth/synth1034/masks/synth_202_00361.png
+BUSI_synth/synth1034/images/synth_202_00362.png	BUSI_synth/synth1034/masks/synth_202_00362.png
+BUSI_synth/synth1034/images/synth_202_00363.png	BUSI_synth/synth1034/masks/synth_202_00363.png
+BUSI_synth/synth1034/images/synth_202_00364.png	BUSI_synth/synth1034/masks/synth_202_00364.png
+BUSI_synth/synth1034/images/synth_202_00365.png	BUSI_synth/synth1034/masks/synth_202_00365.png
+BUSI_synth/synth1034/images/synth_202_00366.png	BUSI_synth/synth1034/masks/synth_202_00366.png
+BUSI_synth/synth1034/images/synth_202_00367.png	BUSI_synth/synth1034/masks/synth_202_00367.png
+BUSI_synth/synth1034/images/synth_202_00368.png	BUSI_synth/synth1034/masks/synth_202_00368.png
+BUSI_synth/synth1034/images/synth_202_00369.png	BUSI_synth/synth1034/masks/synth_202_00369.png
+BUSI_synth/synth1034/images/synth_202_00370.png	BUSI_synth/synth1034/masks/synth_202_00370.png
+BUSI_synth/synth1034/images/synth_202_00371.png	BUSI_synth/synth1034/masks/synth_202_00371.png
+BUSI_synth/synth1034/images/synth_202_00372.png	BUSI_synth/synth1034/masks/synth_202_00372.png
+BUSI_synth/synth1034/images/synth_202_00373.png	BUSI_synth/synth1034/masks/synth_202_00373.png
+BUSI_synth/synth1034/images/synth_202_00374.png	BUSI_synth/synth1034/masks/synth_202_00374.png
+BUSI_synth/synth1034/images/synth_202_00375.png	BUSI_synth/synth1034/masks/synth_202_00375.png
+BUSI_synth/synth1034/images/synth_202_00376.png	BUSI_synth/synth1034/masks/synth_202_00376.png
+BUSI_synth/synth1034/images/synth_202_00377.png	BUSI_synth/synth1034/masks/synth_202_00377.png
+BUSI_synth/synth1034/images/synth_202_00378.png	BUSI_synth/synth1034/masks/synth_202_00378.png
+BUSI_synth/synth1034/images/synth_202_00379.png	BUSI_synth/synth1034/masks/synth_202_00379.png
+BUSI_synth/synth1034/images/synth_202_00380.png	BUSI_synth/synth1034/masks/synth_202_00380.png
+BUSI_synth/synth1034/images/synth_202_00381.png	BUSI_synth/synth1034/masks/synth_202_00381.png
+BUSI_synth/synth1034/images/synth_202_00382.png	BUSI_synth/synth1034/masks/synth_202_00382.png
+BUSI_synth/synth1034/images/synth_202_00383.png	BUSI_synth/synth1034/masks/synth_202_00383.png
+BUSI_synth/synth1034/images/synth_202_00384.png	BUSI_synth/synth1034/masks/synth_202_00384.png
+BUSI_synth/synth1034/images/synth_202_00385.png	BUSI_synth/synth1034/masks/synth_202_00385.png
+BUSI_synth/synth1034/images/synth_202_00386.png	BUSI_synth/synth1034/masks/synth_202_00386.png
+BUSI_synth/synth1034/images/synth_202_00387.png	BUSI_synth/synth1034/masks/synth_202_00387.png
+BUSI_synth/synth1034/images/synth_202_00388.png	BUSI_synth/synth1034/masks/synth_202_00388.png
+BUSI_synth/synth1034/images/synth_202_00389.png	BUSI_synth/synth1034/masks/synth_202_00389.png
+BUSI_synth/synth1034/images/synth_202_00390.png	BUSI_synth/synth1034/masks/synth_202_00390.png
+BUSI_synth/synth1034/images/synth_202_00391.png	BUSI_synth/synth1034/masks/synth_202_00391.png
+BUSI_synth/synth1034/images/synth_202_00392.png	BUSI_synth/synth1034/masks/synth_202_00392.png
+BUSI_synth/synth1034/images/synth_202_00393.png	BUSI_synth/synth1034/masks/synth_202_00393.png
+BUSI_synth/synth1034/images/synth_202_00394.png	BUSI_synth/synth1034/masks/synth_202_00394.png
+BUSI_synth/synth1034/images/synth_202_00395.png	BUSI_synth/synth1034/masks/synth_202_00395.png
+BUSI_synth/synth1034/images/synth_202_00396.png	BUSI_synth/synth1034/masks/synth_202_00396.png
+BUSI_synth/synth1034/images/synth_202_00397.png	BUSI_synth/synth1034/masks/synth_202_00397.png
+BUSI_synth/synth1034/images/synth_202_00398.png	BUSI_synth/synth1034/masks/synth_202_00398.png
+BUSI_synth/synth1034/images/synth_202_00399.png	BUSI_synth/synth1034/masks/synth_202_00399.png
+BUSI_synth/synth1034/images/synth_202_00400.png	BUSI_synth/synth1034/masks/synth_202_00400.png
+BUSI_synth/synth1034/images/synth_202_00401.png	BUSI_synth/synth1034/masks/synth_202_00401.png
+BUSI_synth/synth1034/images/synth_202_00402.png	BUSI_synth/synth1034/masks/synth_202_00402.png
+BUSI_synth/synth1034/images/synth_202_00403.png	BUSI_synth/synth1034/masks/synth_202_00403.png
+BUSI_synth/synth1034/images/synth_202_00404.png	BUSI_synth/synth1034/masks/synth_202_00404.png
+BUSI_synth/synth1034/images/synth_202_00405.png	BUSI_synth/synth1034/masks/synth_202_00405.png
+BUSI_synth/synth1034/images/synth_202_00406.png	BUSI_synth/synth1034/masks/synth_202_00406.png
+BUSI_synth/synth1034/images/synth_202_00407.png	BUSI_synth/synth1034/masks/synth_202_00407.png
+BUSI_synth/synth1034/images/synth_202_00408.png	BUSI_synth/synth1034/masks/synth_202_00408.png
+BUSI_synth/synth1034/images/synth_202_00409.png	BUSI_synth/synth1034/masks/synth_202_00409.png
+BUSI_synth/synth1034/images/synth_202_00410.png	BUSI_synth/synth1034/masks/synth_202_00410.png
+BUSI_synth/synth1034/images/synth_202_00411.png	BUSI_synth/synth1034/masks/synth_202_00411.png
+BUSI_synth/synth1034/images/synth_202_00412.png	BUSI_synth/synth1034/masks/synth_202_00412.png
+BUSI_synth/synth1034/images/synth_202_00413.png	BUSI_synth/synth1034/masks/synth_202_00413.png
+BUSI_synth/synth1034/images/synth_202_00414.png	BUSI_synth/synth1034/masks/synth_202_00414.png
+BUSI_synth/synth1034/images/synth_202_00415.png	BUSI_synth/synth1034/masks/synth_202_00415.png
+BUSI_synth/synth1034/images/synth_202_00416.png	BUSI_synth/synth1034/masks/synth_202_00416.png
+BUSI_synth/synth1034/images/synth_202_00417.png	BUSI_synth/synth1034/masks/synth_202_00417.png
+BUSI_synth/synth1034/images/synth_202_00418.png	BUSI_synth/synth1034/masks/synth_202_00418.png
+BUSI_synth/synth1034/images/synth_202_00419.png	BUSI_synth/synth1034/masks/synth_202_00419.png
+BUSI_synth/synth1034/images/synth_202_00420.png	BUSI_synth/synth1034/masks/synth_202_00420.png
+BUSI_synth/synth1034/images/synth_202_00421.png	BUSI_synth/synth1034/masks/synth_202_00421.png
+BUSI_synth/synth1034/images/synth_202_00422.png	BUSI_synth/synth1034/masks/synth_202_00422.png
+BUSI_synth/synth1034/images/synth_202_00423.png	BUSI_synth/synth1034/masks/synth_202_00423.png
+BUSI_synth/synth1034/images/synth_202_00424.png	BUSI_synth/synth1034/masks/synth_202_00424.png
+BUSI_synth/synth1034/images/synth_202_00425.png	BUSI_synth/synth1034/masks/synth_202_00425.png
+BUSI_synth/synth1034/images/synth_202_00426.png	BUSI_synth/synth1034/masks/synth_202_00426.png
+BUSI_synth/synth1034/images/synth_202_00427.png	BUSI_synth/synth1034/masks/synth_202_00427.png
+BUSI_synth/synth1034/images/synth_202_00428.png	BUSI_synth/synth1034/masks/synth_202_00428.png
+BUSI_synth/synth1034/images/synth_202_00429.png	BUSI_synth/synth1034/masks/synth_202_00429.png
+BUSI_synth/synth1034/images/synth_202_00430.png	BUSI_synth/synth1034/masks/synth_202_00430.png
+BUSI_synth/synth1034/images/synth_202_00431.png	BUSI_synth/synth1034/masks/synth_202_00431.png
+BUSI_synth/synth1034/images/synth_202_00432.png	BUSI_synth/synth1034/masks/synth_202_00432.png
+BUSI_synth/synth1034/images/synth_202_00433.png	BUSI_synth/synth1034/masks/synth_202_00433.png
+BUSI_synth/synth1034/images/synth_202_00434.png	BUSI_synth/synth1034/masks/synth_202_00434.png
+BUSI_synth/synth1034/images/synth_202_00435.png	BUSI_synth/synth1034/masks/synth_202_00435.png
+BUSI_synth/synth1034/images/synth_202_00436.png	BUSI_synth/synth1034/masks/synth_202_00436.png
+BUSI_synth/synth1034/images/synth_202_00437.png	BUSI_synth/synth1034/masks/synth_202_00437.png
+BUSI_synth/synth1034/images/synth_202_00438.png	BUSI_synth/synth1034/masks/synth_202_00438.png
+BUSI_synth/synth1034/images/synth_202_00439.png	BUSI_synth/synth1034/masks/synth_202_00439.png
+BUSI_synth/synth1034/images/synth_202_00440.png	BUSI_synth/synth1034/masks/synth_202_00440.png
+BUSI_synth/synth1034/images/synth_202_00441.png	BUSI_synth/synth1034/masks/synth_202_00441.png
+BUSI_synth/synth1034/images/synth_202_00442.png	BUSI_synth/synth1034/masks/synth_202_00442.png
+BUSI_synth/synth1034/images/synth_202_00443.png	BUSI_synth/synth1034/masks/synth_202_00443.png
+BUSI_synth/synth1034/images/synth_202_00444.png	BUSI_synth/synth1034/masks/synth_202_00444.png
+BUSI_synth/synth1034/images/synth_202_00445.png	BUSI_synth/synth1034/masks/synth_202_00445.png
+BUSI_synth/synth1034/images/synth_202_00446.png	BUSI_synth/synth1034/masks/synth_202_00446.png
+BUSI_synth/synth1034/images/synth_202_00447.png	BUSI_synth/synth1034/masks/synth_202_00447.png
+BUSI_synth/synth1034/images/synth_202_00448.png	BUSI_synth/synth1034/masks/synth_202_00448.png
+BUSI_synth/synth1034/images/synth_202_00449.png	BUSI_synth/synth1034/masks/synth_202_00449.png
+BUSI_synth/synth1034/images/synth_202_00450.png	BUSI_synth/synth1034/masks/synth_202_00450.png
+BUSI_synth/synth1034/images/synth_202_00451.png	BUSI_synth/synth1034/masks/synth_202_00451.png
+BUSI_synth/synth1034/images/synth_202_00452.png	BUSI_synth/synth1034/masks/synth_202_00452.png
+BUSI_synth/synth1034/images/synth_202_00453.png	BUSI_synth/synth1034/masks/synth_202_00453.png
+BUSI_synth/synth1034/images/synth_202_00454.png	BUSI_synth/synth1034/masks/synth_202_00454.png
+BUSI_synth/synth1034/images/synth_202_00455.png	BUSI_synth/synth1034/masks/synth_202_00455.png
+BUSI_synth/synth1034/images/synth_202_00456.png	BUSI_synth/synth1034/masks/synth_202_00456.png
+BUSI_synth/synth1034/images/synth_202_00457.png	BUSI_synth/synth1034/masks/synth_202_00457.png
+BUSI_synth/synth1034/images/synth_202_00458.png	BUSI_synth/synth1034/masks/synth_202_00458.png
+BUSI_synth/synth1034/images/synth_202_00459.png	BUSI_synth/synth1034/masks/synth_202_00459.png
+BUSI_synth/synth1034/images/synth_202_00460.png	BUSI_synth/synth1034/masks/synth_202_00460.png
+BUSI_synth/synth1034/images/synth_202_00461.png	BUSI_synth/synth1034/masks/synth_202_00461.png
+BUSI_synth/synth1034/images/synth_202_00462.png	BUSI_synth/synth1034/masks/synth_202_00462.png
+BUSI_synth/synth1034/images/synth_202_00463.png	BUSI_synth/synth1034/masks/synth_202_00463.png
+BUSI_synth/synth1034/images/synth_202_00464.png	BUSI_synth/synth1034/masks/synth_202_00464.png
+BUSI_synth/synth1034/images/synth_202_00465.png	BUSI_synth/synth1034/masks/synth_202_00465.png
+BUSI_synth/synth1034/images/synth_202_00466.png	BUSI_synth/synth1034/masks/synth_202_00466.png
+BUSI_synth/synth1034/images/synth_202_00467.png	BUSI_synth/synth1034/masks/synth_202_00467.png
+BUSI_synth/synth1034/images/synth_202_00468.png	BUSI_synth/synth1034/masks/synth_202_00468.png
+BUSI_synth/synth1034/images/synth_202_00469.png	BUSI_synth/synth1034/masks/synth_202_00469.png
+BUSI_synth/synth1034/images/synth_202_00470.png	BUSI_synth/synth1034/masks/synth_202_00470.png
+BUSI_synth/synth1034/images/synth_202_00471.png	BUSI_synth/synth1034/masks/synth_202_00471.png
+BUSI_synth/synth1034/images/synth_202_00472.png	BUSI_synth/synth1034/masks/synth_202_00472.png
+BUSI_synth/synth1034/images/synth_202_00473.png	BUSI_synth/synth1034/masks/synth_202_00473.png
+BUSI_synth/synth1034/images/synth_202_00474.png	BUSI_synth/synth1034/masks/synth_202_00474.png
+BUSI_synth/synth1034/images/synth_202_00475.png	BUSI_synth/synth1034/masks/synth_202_00475.png
+BUSI_synth/synth1034/images/synth_202_00476.png	BUSI_synth/synth1034/masks/synth_202_00476.png
+BUSI_synth/synth1034/images/synth_202_00477.png	BUSI_synth/synth1034/masks/synth_202_00477.png
+BUSI_synth/synth1034/images/synth_202_00478.png	BUSI_synth/synth1034/masks/synth_202_00478.png
+BUSI_synth/synth1034/images/synth_202_00479.png	BUSI_synth/synth1034/masks/synth_202_00479.png
+BUSI_synth/synth1034/images/synth_202_00480.png	BUSI_synth/synth1034/masks/synth_202_00480.png
+BUSI_synth/synth1034/images/synth_202_00481.png	BUSI_synth/synth1034/masks/synth_202_00481.png
+BUSI_synth/synth1034/images/synth_202_00482.png	BUSI_synth/synth1034/masks/synth_202_00482.png
+BUSI_synth/synth1034/images/synth_202_00483.png	BUSI_synth/synth1034/masks/synth_202_00483.png
+BUSI_synth/synth1034/images/synth_202_00484.png	BUSI_synth/synth1034/masks/synth_202_00484.png
+BUSI_synth/synth1034/images/synth_202_00485.png	BUSI_synth/synth1034/masks/synth_202_00485.png
+BUSI_synth/synth1034/images/synth_202_00486.png	BUSI_synth/synth1034/masks/synth_202_00486.png
+BUSI_synth/synth1034/images/synth_202_00487.png	BUSI_synth/synth1034/masks/synth_202_00487.png
+BUSI_synth/synth1034/images/synth_202_00488.png	BUSI_synth/synth1034/masks/synth_202_00488.png
+BUSI_synth/synth1034/images/synth_202_00489.png	BUSI_synth/synth1034/masks/synth_202_00489.png
+BUSI_synth/synth1034/images/synth_202_00490.png	BUSI_synth/synth1034/masks/synth_202_00490.png
+BUSI_synth/synth1034/images/synth_202_00491.png	BUSI_synth/synth1034/masks/synth_202_00491.png
+BUSI_synth/synth1034/images/synth_202_00492.png	BUSI_synth/synth1034/masks/synth_202_00492.png
+BUSI_synth/synth1034/images/synth_202_00493.png	BUSI_synth/synth1034/masks/synth_202_00493.png
+BUSI_synth/synth1034/images/synth_202_00494.png	BUSI_synth/synth1034/masks/synth_202_00494.png
+BUSI_synth/synth1034/images/synth_202_00495.png	BUSI_synth/synth1034/masks/synth_202_00495.png
+BUSI_synth/synth1034/images/synth_202_00496.png	BUSI_synth/synth1034/masks/synth_202_00496.png
+BUSI_synth/synth1034/images/synth_202_00497.png	BUSI_synth/synth1034/masks/synth_202_00497.png
+BUSI_synth/synth1034/images/synth_202_00498.png	BUSI_synth/synth1034/masks/synth_202_00498.png
+BUSI_synth/synth1034/images/synth_202_00499.png	BUSI_synth/synth1034/masks/synth_202_00499.png
+BUSI_synth/synth1034/images/synth_202_00500.png	BUSI_synth/synth1034/masks/synth_202_00500.png
+BUSI_synth/synth1034/images/synth_202_00501.png	BUSI_synth/synth1034/masks/synth_202_00501.png
+BUSI_synth/synth1034/images/synth_202_00502.png	BUSI_synth/synth1034/masks/synth_202_00502.png
+BUSI_synth/synth1034/images/synth_202_00503.png	BUSI_synth/synth1034/masks/synth_202_00503.png
+BUSI_synth/synth1034/images/synth_202_00504.png	BUSI_synth/synth1034/masks/synth_202_00504.png
+BUSI_synth/synth1034/images/synth_202_00505.png	BUSI_synth/synth1034/masks/synth_202_00505.png
+BUSI_synth/synth1034/images/synth_202_00506.png	BUSI_synth/synth1034/masks/synth_202_00506.png
+BUSI_synth/synth1034/images/synth_202_00507.png	BUSI_synth/synth1034/masks/synth_202_00507.png
+BUSI_synth/synth1034/images/synth_202_00508.png	BUSI_synth/synth1034/masks/synth_202_00508.png
+BUSI_synth/synth1034/images/synth_202_00509.png	BUSI_synth/synth1034/masks/synth_202_00509.png
+BUSI_synth/synth1034/images/synth_202_00510.png	BUSI_synth/synth1034/masks/synth_202_00510.png
+BUSI_synth/synth1034/images/synth_202_00511.png	BUSI_synth/synth1034/masks/synth_202_00511.png
+BUSI_synth/synth1034/images/synth_202_00512.png	BUSI_synth/synth1034/masks/synth_202_00512.png
+BUSI_synth/synth1034/images/synth_202_00513.png	BUSI_synth/synth1034/masks/synth_202_00513.png
+BUSI_synth/synth1034/images/synth_202_00514.png	BUSI_synth/synth1034/masks/synth_202_00514.png
+BUSI_synth/synth1034/images/synth_202_00515.png	BUSI_synth/synth1034/masks/synth_202_00515.png
+BUSI_synth/synth1034/images/synth_202_00516.png	BUSI_synth/synth1034/masks/synth_202_00516.png
+BUSI_synth/synth1034/images/synth_202_00517.png	BUSI_synth/synth1034/masks/synth_202_00517.png
+BUSI_synth/synth1034/images/synth_202_00518.png	BUSI_synth/synth1034/masks/synth_202_00518.png
+BUSI_synth/synth1034/images/synth_202_00519.png	BUSI_synth/synth1034/masks/synth_202_00519.png
+BUSI_synth/synth1034/images/synth_202_00520.png	BUSI_synth/synth1034/masks/synth_202_00520.png
+BUSI_synth/synth1034/images/synth_202_00521.png	BUSI_synth/synth1034/masks/synth_202_00521.png
+BUSI_synth/synth1034/images/synth_202_00522.png	BUSI_synth/synth1034/masks/synth_202_00522.png
+BUSI_synth/synth1034/images/synth_202_00523.png	BUSI_synth/synth1034/masks/synth_202_00523.png
+BUSI_synth/synth1034/images/synth_202_00524.png	BUSI_synth/synth1034/masks/synth_202_00524.png
+BUSI_synth/synth1034/images/synth_202_00525.png	BUSI_synth/synth1034/masks/synth_202_00525.png
+BUSI_synth/synth1034/images/synth_202_00526.png	BUSI_synth/synth1034/masks/synth_202_00526.png
+BUSI_synth/synth1034/images/synth_202_00527.png	BUSI_synth/synth1034/masks/synth_202_00527.png
+BUSI_synth/synth1034/images/synth_202_00528.png	BUSI_synth/synth1034/masks/synth_202_00528.png
+BUSI_synth/synth1034/images/synth_202_00529.png	BUSI_synth/synth1034/masks/synth_202_00529.png
+BUSI_synth/synth1034/images/synth_202_00530.png	BUSI_synth/synth1034/masks/synth_202_00530.png
+BUSI_synth/synth1034/images/synth_202_00531.png	BUSI_synth/synth1034/masks/synth_202_00531.png
+BUSI_synth/synth1034/images/synth_202_00532.png	BUSI_synth/synth1034/masks/synth_202_00532.png
+BUSI_synth/synth1034/images/synth_202_00533.png	BUSI_synth/synth1034/masks/synth_202_00533.png
+BUSI_synth/synth1034/images/synth_202_00534.png	BUSI_synth/synth1034/masks/synth_202_00534.png
+BUSI_synth/synth1034/images/synth_202_00535.png	BUSI_synth/synth1034/masks/synth_202_00535.png
+BUSI_synth/synth1034/images/synth_202_00536.png	BUSI_synth/synth1034/masks/synth_202_00536.png
+BUSI_synth/synth1034/images/synth_202_00537.png	BUSI_synth/synth1034/masks/synth_202_00537.png
+BUSI_synth/synth1034/images/synth_202_00538.png	BUSI_synth/synth1034/masks/synth_202_00538.png
+BUSI_synth/synth1034/images/synth_202_00539.png	BUSI_synth/synth1034/masks/synth_202_00539.png
+BUSI_synth/synth1034/images/synth_202_00540.png	BUSI_synth/synth1034/masks/synth_202_00540.png
+BUSI_synth/synth1034/images/synth_202_00541.png	BUSI_synth/synth1034/masks/synth_202_00541.png
+BUSI_synth/synth1034/images/synth_202_00542.png	BUSI_synth/synth1034/masks/synth_202_00542.png
+BUSI_synth/synth1034/images/synth_202_00543.png	BUSI_synth/synth1034/masks/synth_202_00543.png
+BUSI_synth/synth1034/images/synth_202_00544.png	BUSI_synth/synth1034/masks/synth_202_00544.png
+BUSI_synth/synth1034/images/synth_202_00545.png	BUSI_synth/synth1034/masks/synth_202_00545.png
+BUSI_synth/synth1034/images/synth_202_00546.png	BUSI_synth/synth1034/masks/synth_202_00546.png
+BUSI_synth/synth1034/images/synth_202_00547.png	BUSI_synth/synth1034/masks/synth_202_00547.png
+BUSI_synth/synth1034/images/synth_202_00548.png	BUSI_synth/synth1034/masks/synth_202_00548.png
+BUSI_synth/synth1034/images/synth_202_00549.png	BUSI_synth/synth1034/masks/synth_202_00549.png
+BUSI_synth/synth1034/images/synth_202_00550.png	BUSI_synth/synth1034/masks/synth_202_00550.png
+BUSI_synth/synth1034/images/synth_202_00551.png	BUSI_synth/synth1034/masks/synth_202_00551.png
+BUSI_synth/synth1034/images/synth_202_00552.png	BUSI_synth/synth1034/masks/synth_202_00552.png
+BUSI_synth/synth1034/images/synth_202_00553.png	BUSI_synth/synth1034/masks/synth_202_00553.png
+BUSI_synth/synth1034/images/synth_202_00554.png	BUSI_synth/synth1034/masks/synth_202_00554.png
+BUSI_synth/synth1034/images/synth_202_00555.png	BUSI_synth/synth1034/masks/synth_202_00555.png
+BUSI_synth/synth1034/images/synth_202_00556.png	BUSI_synth/synth1034/masks/synth_202_00556.png
+BUSI_synth/synth1034/images/synth_202_00557.png	BUSI_synth/synth1034/masks/synth_202_00557.png
+BUSI_synth/synth1034/images/synth_202_00558.png	BUSI_synth/synth1034/masks/synth_202_00558.png
+BUSI_synth/synth1034/images/synth_202_00559.png	BUSI_synth/synth1034/masks/synth_202_00559.png
+BUSI_synth/synth1034/images/synth_202_00560.png	BUSI_synth/synth1034/masks/synth_202_00560.png
+BUSI_synth/synth1034/images/synth_202_00561.png	BUSI_synth/synth1034/masks/synth_202_00561.png
+BUSI_synth/synth1034/images/synth_202_00562.png	BUSI_synth/synth1034/masks/synth_202_00562.png
+BUSI_synth/synth1034/images/synth_202_00563.png	BUSI_synth/synth1034/masks/synth_202_00563.png
+BUSI_synth/synth1034/images/synth_202_00564.png	BUSI_synth/synth1034/masks/synth_202_00564.png
+BUSI_synth/synth1034/images/synth_202_00565.png	BUSI_synth/synth1034/masks/synth_202_00565.png
+BUSI_synth/synth1034/images/synth_202_00566.png	BUSI_synth/synth1034/masks/synth_202_00566.png
+BUSI_synth/synth1034/images/synth_202_00567.png	BUSI_synth/synth1034/masks/synth_202_00567.png
+BUSI_synth/synth1034/images/synth_202_00568.png	BUSI_synth/synth1034/masks/synth_202_00568.png
+BUSI_synth/synth1034/images/synth_202_00569.png	BUSI_synth/synth1034/masks/synth_202_00569.png
+BUSI_synth/synth1034/images/synth_202_00570.png	BUSI_synth/synth1034/masks/synth_202_00570.png
+BUSI_synth/synth1034/images/synth_202_00571.png	BUSI_synth/synth1034/masks/synth_202_00571.png
+BUSI_synth/synth1034/images/synth_202_00572.png	BUSI_synth/synth1034/masks/synth_202_00572.png
+BUSI_synth/synth1034/images/synth_202_00573.png	BUSI_synth/synth1034/masks/synth_202_00573.png
+BUSI_synth/synth1034/images/synth_202_00574.png	BUSI_synth/synth1034/masks/synth_202_00574.png
+BUSI_synth/synth1034/images/synth_202_00575.png	BUSI_synth/synth1034/masks/synth_202_00575.png
+BUSI_synth/synth1034/images/synth_202_00576.png	BUSI_synth/synth1034/masks/synth_202_00576.png
+BUSI_synth/synth1034/images/synth_202_00577.png	BUSI_synth/synth1034/masks/synth_202_00577.png
+BUSI_synth/synth1034/images/synth_202_00578.png	BUSI_synth/synth1034/masks/synth_202_00578.png
+BUSI_synth/synth1034/images/synth_202_00579.png	BUSI_synth/synth1034/masks/synth_202_00579.png
+BUSI_synth/synth1034/images/synth_202_00580.png	BUSI_synth/synth1034/masks/synth_202_00580.png
+BUSI_synth/synth1034/images/synth_202_00581.png	BUSI_synth/synth1034/masks/synth_202_00581.png
+BUSI_synth/synth1034/images/synth_202_00582.png	BUSI_synth/synth1034/masks/synth_202_00582.png
+BUSI_synth/synth1034/images/synth_202_00583.png	BUSI_synth/synth1034/masks/synth_202_00583.png
+BUSI_synth/synth1034/images/synth_202_00584.png	BUSI_synth/synth1034/masks/synth_202_00584.png
+BUSI_synth/synth1034/images/synth_202_00585.png	BUSI_synth/synth1034/masks/synth_202_00585.png
+BUSI_synth/synth1034/images/synth_202_00586.png	BUSI_synth/synth1034/masks/synth_202_00586.png
+BUSI_synth/synth1034/images/synth_202_00587.png	BUSI_synth/synth1034/masks/synth_202_00587.png
+BUSI_synth/synth1034/images/synth_202_00588.png	BUSI_synth/synth1034/masks/synth_202_00588.png
+BUSI_synth/synth1034/images/synth_202_00589.png	BUSI_synth/synth1034/masks/synth_202_00589.png
+BUSI_synth/synth1034/images/synth_202_00590.png	BUSI_synth/synth1034/masks/synth_202_00590.png
+BUSI_synth/synth1034/images/synth_202_00591.png	BUSI_synth/synth1034/masks/synth_202_00591.png
+BUSI_synth/synth1034/images/synth_202_00592.png	BUSI_synth/synth1034/masks/synth_202_00592.png
+BUSI_synth/synth1034/images/synth_202_00593.png	BUSI_synth/synth1034/masks/synth_202_00593.png
+BUSI_synth/synth1034/images/synth_202_00594.png	BUSI_synth/synth1034/masks/synth_202_00594.png
+BUSI_synth/synth1034/images/synth_202_00595.png	BUSI_synth/synth1034/masks/synth_202_00595.png
+BUSI_synth/synth1034/images/synth_202_00596.png	BUSI_synth/synth1034/masks/synth_202_00596.png
+BUSI_synth/synth1034/images/synth_202_00597.png	BUSI_synth/synth1034/masks/synth_202_00597.png
+BUSI_synth/synth1034/images/synth_202_00598.png	BUSI_synth/synth1034/masks/synth_202_00598.png
+BUSI_synth/synth1034/images/synth_202_00599.png	BUSI_synth/synth1034/masks/synth_202_00599.png
+BUSI_synth/synth1034/images/synth_202_00600.png	BUSI_synth/synth1034/masks/synth_202_00600.png
+BUSI_synth/synth1034/images/synth_202_00601.png	BUSI_synth/synth1034/masks/synth_202_00601.png
+BUSI_synth/synth1034/images/synth_202_00602.png	BUSI_synth/synth1034/masks/synth_202_00602.png
+BUSI_synth/synth1034/images/synth_202_00603.png	BUSI_synth/synth1034/masks/synth_202_00603.png
+BUSI_synth/synth1034/images/synth_202_00604.png	BUSI_synth/synth1034/masks/synth_202_00604.png
+BUSI_synth/synth1034/images/synth_202_00605.png	BUSI_synth/synth1034/masks/synth_202_00605.png
+BUSI_synth/synth1034/images/synth_202_00606.png	BUSI_synth/synth1034/masks/synth_202_00606.png
+BUSI_synth/synth1034/images/synth_202_00607.png	BUSI_synth/synth1034/masks/synth_202_00607.png
+BUSI_synth/synth1034/images/synth_202_00608.png	BUSI_synth/synth1034/masks/synth_202_00608.png
+BUSI_synth/synth1034/images/synth_202_00609.png	BUSI_synth/synth1034/masks/synth_202_00609.png
+BUSI_synth/synth1034/images/synth_202_00610.png	BUSI_synth/synth1034/masks/synth_202_00610.png
+BUSI_synth/synth1034/images/synth_202_00611.png	BUSI_synth/synth1034/masks/synth_202_00611.png
+BUSI_synth/synth1034/images/synth_202_00612.png	BUSI_synth/synth1034/masks/synth_202_00612.png
+BUSI_synth/synth1034/images/synth_202_00613.png	BUSI_synth/synth1034/masks/synth_202_00613.png
+BUSI_synth/synth1034/images/synth_202_00614.png	BUSI_synth/synth1034/masks/synth_202_00614.png
+BUSI_synth/synth1034/images/synth_202_00615.png	BUSI_synth/synth1034/masks/synth_202_00615.png
+BUSI_synth/synth1034/images/synth_202_00616.png	BUSI_synth/synth1034/masks/synth_202_00616.png
+BUSI_synth/synth1034/images/synth_202_00617.png	BUSI_synth/synth1034/masks/synth_202_00617.png
+BUSI_synth/synth1034/images/synth_202_00618.png	BUSI_synth/synth1034/masks/synth_202_00618.png
+BUSI_synth/synth1034/images/synth_202_00619.png	BUSI_synth/synth1034/masks/synth_202_00619.png
+BUSI_synth/synth1034/images/synth_202_00620.png	BUSI_synth/synth1034/masks/synth_202_00620.png
+BUSI_synth/synth1034/images/synth_202_00621.png	BUSI_synth/synth1034/masks/synth_202_00621.png
+BUSI_synth/synth1034/images/synth_202_00622.png	BUSI_synth/synth1034/masks/synth_202_00622.png
+BUSI_synth/synth1034/images/synth_202_00623.png	BUSI_synth/synth1034/masks/synth_202_00623.png
+BUSI_synth/synth1034/images/synth_202_00624.png	BUSI_synth/synth1034/masks/synth_202_00624.png
+BUSI_synth/synth1034/images/synth_202_00625.png	BUSI_synth/synth1034/masks/synth_202_00625.png
+BUSI_synth/synth1034/images/synth_202_00626.png	BUSI_synth/synth1034/masks/synth_202_00626.png
+BUSI_synth/synth1034/images/synth_202_00627.png	BUSI_synth/synth1034/masks/synth_202_00627.png
+BUSI_synth/synth1034/images/synth_202_00628.png	BUSI_synth/synth1034/masks/synth_202_00628.png
+BUSI_synth/synth1034/images/synth_202_00629.png	BUSI_synth/synth1034/masks/synth_202_00629.png
+BUSI_synth/synth1034/images/synth_202_00630.png	BUSI_synth/synth1034/masks/synth_202_00630.png
+BUSI_synth/synth1034/images/synth_202_00631.png	BUSI_synth/synth1034/masks/synth_202_00631.png
+BUSI_synth/synth1034/images/synth_202_00632.png	BUSI_synth/synth1034/masks/synth_202_00632.png
+BUSI_synth/synth1034/images/synth_202_00633.png	BUSI_synth/synth1034/masks/synth_202_00633.png
+BUSI_synth/synth1034/images/synth_202_00634.png	BUSI_synth/synth1034/masks/synth_202_00634.png
+BUSI_synth/synth1034/images/synth_202_00635.png	BUSI_synth/synth1034/masks/synth_202_00635.png
+BUSI_synth/synth1034/images/synth_202_00636.png	BUSI_synth/synth1034/masks/synth_202_00636.png
+BUSI_synth/synth1034/images/synth_202_00637.png	BUSI_synth/synth1034/masks/synth_202_00637.png
+BUSI_synth/synth1034/images/synth_202_00638.png	BUSI_synth/synth1034/masks/synth_202_00638.png
+BUSI_synth/synth1034/images/synth_202_00639.png	BUSI_synth/synth1034/masks/synth_202_00639.png
+BUSI_synth/synth1034/images/synth_202_00640.png	BUSI_synth/synth1034/masks/synth_202_00640.png
+BUSI_synth/synth1034/images/synth_202_00641.png	BUSI_synth/synth1034/masks/synth_202_00641.png
+BUSI_synth/synth1034/images/synth_202_00642.png	BUSI_synth/synth1034/masks/synth_202_00642.png
+BUSI_synth/synth1034/images/synth_202_00643.png	BUSI_synth/synth1034/masks/synth_202_00643.png
+BUSI_synth/synth1034/images/synth_202_00644.png	BUSI_synth/synth1034/masks/synth_202_00644.png
+BUSI_synth/synth1034/images/synth_202_00645.png	BUSI_synth/synth1034/masks/synth_202_00645.png
+BUSI_synth/synth1034/images/synth_202_00646.png	BUSI_synth/synth1034/masks/synth_202_00646.png
+BUSI_synth/synth1034/images/synth_202_00647.png	BUSI_synth/synth1034/masks/synth_202_00647.png
+BUSI_synth/synth1034/images/synth_202_00648.png	BUSI_synth/synth1034/masks/synth_202_00648.png
+BUSI_synth/synth1034/images/synth_202_00649.png	BUSI_synth/synth1034/masks/synth_202_00649.png
+BUSI_synth/synth1034/images/synth_202_00650.png	BUSI_synth/synth1034/masks/synth_202_00650.png
+BUSI_synth/synth1034/images/synth_202_00651.png	BUSI_synth/synth1034/masks/synth_202_00651.png
+BUSI_synth/synth1034/images/synth_202_00652.png	BUSI_synth/synth1034/masks/synth_202_00652.png
+BUSI_synth/synth1034/images/synth_202_00653.png	BUSI_synth/synth1034/masks/synth_202_00653.png
+BUSI_synth/synth1034/images/synth_202_00654.png	BUSI_synth/synth1034/masks/synth_202_00654.png
+BUSI_synth/synth1034/images/synth_202_00655.png	BUSI_synth/synth1034/masks/synth_202_00655.png
+BUSI_synth/synth1034/images/synth_202_00656.png	BUSI_synth/synth1034/masks/synth_202_00656.png
+BUSI_synth/synth1034/images/synth_202_00657.png	BUSI_synth/synth1034/masks/synth_202_00657.png
+BUSI_synth/synth1034/images/synth_202_00658.png	BUSI_synth/synth1034/masks/synth_202_00658.png
+BUSI_synth/synth1034/images/synth_202_00659.png	BUSI_synth/synth1034/masks/synth_202_00659.png
+BUSI_synth/synth1034/images/synth_202_00660.png	BUSI_synth/synth1034/masks/synth_202_00660.png
+BUSI_synth/synth1034/images/synth_202_00661.png	BUSI_synth/synth1034/masks/synth_202_00661.png
+BUSI_synth/synth1034/images/synth_202_00662.png	BUSI_synth/synth1034/masks/synth_202_00662.png
+BUSI_synth/synth1034/images/synth_202_00663.png	BUSI_synth/synth1034/masks/synth_202_00663.png
+BUSI_synth/synth1034/images/synth_202_00664.png	BUSI_synth/synth1034/masks/synth_202_00664.png
+BUSI_synth/synth1034/images/synth_202_00665.png	BUSI_synth/synth1034/masks/synth_202_00665.png
+BUSI_synth/synth1034/images/synth_202_00666.png	BUSI_synth/synth1034/masks/synth_202_00666.png
+BUSI_synth/synth1034/images/synth_202_00667.png	BUSI_synth/synth1034/masks/synth_202_00667.png
+BUSI_synth/synth1034/images/synth_202_00668.png	BUSI_synth/synth1034/masks/synth_202_00668.png
+BUSI_synth/synth1034/images/synth_202_00669.png	BUSI_synth/synth1034/masks/synth_202_00669.png
+BUSI_synth/synth1034/images/synth_202_00670.png	BUSI_synth/synth1034/masks/synth_202_00670.png
+BUSI_synth/synth1034/images/synth_202_00671.png	BUSI_synth/synth1034/masks/synth_202_00671.png
+BUSI_synth/synth1034/images/synth_202_00672.png	BUSI_synth/synth1034/masks/synth_202_00672.png
+BUSI_synth/synth1034/images/synth_202_00673.png	BUSI_synth/synth1034/masks/synth_202_00673.png
+BUSI_synth/synth1034/images/synth_202_00674.png	BUSI_synth/synth1034/masks/synth_202_00674.png
+BUSI_synth/synth1034/images/synth_202_00675.png	BUSI_synth/synth1034/masks/synth_202_00675.png
+BUSI_synth/synth1034/images/synth_202_00676.png	BUSI_synth/synth1034/masks/synth_202_00676.png
+BUSI_synth/synth1034/images/synth_202_00677.png	BUSI_synth/synth1034/masks/synth_202_00677.png
+BUSI_synth/synth1034/images/synth_202_00678.png	BUSI_synth/synth1034/masks/synth_202_00678.png
+BUSI_synth/synth1034/images/synth_202_00679.png	BUSI_synth/synth1034/masks/synth_202_00679.png
+BUSI_synth/synth1034/images/synth_202_00680.png	BUSI_synth/synth1034/masks/synth_202_00680.png
+BUSI_synth/synth1034/images/synth_202_00681.png	BUSI_synth/synth1034/masks/synth_202_00681.png
+BUSI_synth/synth1034/images/synth_202_00682.png	BUSI_synth/synth1034/masks/synth_202_00682.png
+BUSI_synth/synth1034/images/synth_202_00683.png	BUSI_synth/synth1034/masks/synth_202_00683.png
+BUSI_synth/synth1034/images/synth_202_00684.png	BUSI_synth/synth1034/masks/synth_202_00684.png
+BUSI_synth/synth1034/images/synth_202_00685.png	BUSI_synth/synth1034/masks/synth_202_00685.png
+BUSI_synth/synth1034/images/synth_202_00686.png	BUSI_synth/synth1034/masks/synth_202_00686.png
+BUSI_synth/synth1034/images/synth_202_00687.png	BUSI_synth/synth1034/masks/synth_202_00687.png
+BUSI_synth/synth1034/images/synth_202_00688.png	BUSI_synth/synth1034/masks/synth_202_00688.png
+BUSI_synth/synth1034/images/synth_202_00689.png	BUSI_synth/synth1034/masks/synth_202_00689.png
+BUSI_synth/synth1034/images/synth_202_00690.png	BUSI_synth/synth1034/masks/synth_202_00690.png
+BUSI_synth/synth1034/images/synth_202_00691.png	BUSI_synth/synth1034/masks/synth_202_00691.png
+BUSI_synth/synth1034/images/synth_202_00692.png	BUSI_synth/synth1034/masks/synth_202_00692.png
+BUSI_synth/synth1034/images/synth_202_00693.png	BUSI_synth/synth1034/masks/synth_202_00693.png
+BUSI_synth/synth1034/images/synth_202_00694.png	BUSI_synth/synth1034/masks/synth_202_00694.png
+BUSI_synth/synth1034/images/synth_202_00695.png	BUSI_synth/synth1034/masks/synth_202_00695.png
+BUSI_synth/synth1034/images/synth_202_00696.png	BUSI_synth/synth1034/masks/synth_202_00696.png
+BUSI_synth/synth1034/images/synth_202_00697.png	BUSI_synth/synth1034/masks/synth_202_00697.png
+BUSI_synth/synth1034/images/synth_202_00698.png	BUSI_synth/synth1034/masks/synth_202_00698.png
+BUSI_synth/synth1034/images/synth_202_00699.png	BUSI_synth/synth1034/masks/synth_202_00699.png
+BUSI_synth/synth1034/images/synth_202_00700.png	BUSI_synth/synth1034/masks/synth_202_00700.png
+BUSI_synth/synth1034/images/synth_202_00701.png	BUSI_synth/synth1034/masks/synth_202_00701.png
+BUSI_synth/synth1034/images/synth_202_00702.png	BUSI_synth/synth1034/masks/synth_202_00702.png
+BUSI_synth/synth1034/images/synth_202_00703.png	BUSI_synth/synth1034/masks/synth_202_00703.png
+BUSI_synth/synth1034/images/synth_202_00704.png	BUSI_synth/synth1034/masks/synth_202_00704.png
+BUSI_synth/synth1034/images/synth_202_00705.png	BUSI_synth/synth1034/masks/synth_202_00705.png
+BUSI_synth/synth1034/images/synth_202_00706.png	BUSI_synth/synth1034/masks/synth_202_00706.png
+BUSI_synth/synth1034/images/synth_202_00707.png	BUSI_synth/synth1034/masks/synth_202_00707.png
+BUSI_synth/synth1034/images/synth_202_00708.png	BUSI_synth/synth1034/masks/synth_202_00708.png
+BUSI_synth/synth1034/images/synth_202_00709.png	BUSI_synth/synth1034/masks/synth_202_00709.png
+BUSI_synth/synth1034/images/synth_202_00710.png	BUSI_synth/synth1034/masks/synth_202_00710.png
+BUSI_synth/synth1034/images/synth_202_00711.png	BUSI_synth/synth1034/masks/synth_202_00711.png
+BUSI_synth/synth1034/images/synth_202_00712.png	BUSI_synth/synth1034/masks/synth_202_00712.png
+BUSI_synth/synth1034/images/synth_202_00713.png	BUSI_synth/synth1034/masks/synth_202_00713.png
+BUSI_synth/synth1034/images/synth_202_00714.png	BUSI_synth/synth1034/masks/synth_202_00714.png
+BUSI_synth/synth1034/images/synth_202_00715.png	BUSI_synth/synth1034/masks/synth_202_00715.png
+BUSI_synth/synth1034/images/synth_202_00716.png	BUSI_synth/synth1034/masks/synth_202_00716.png
+BUSI_synth/synth1034/images/synth_202_00717.png	BUSI_synth/synth1034/masks/synth_202_00717.png
+BUSI_synth/synth1034/images/synth_202_00718.png	BUSI_synth/synth1034/masks/synth_202_00718.png
+BUSI_synth/synth1034/images/synth_202_00719.png	BUSI_synth/synth1034/masks/synth_202_00719.png
+BUSI_synth/synth1034/images/synth_202_00720.png	BUSI_synth/synth1034/masks/synth_202_00720.png
+BUSI_synth/synth1034/images/synth_202_00721.png	BUSI_synth/synth1034/masks/synth_202_00721.png
+BUSI_synth/synth1034/images/synth_202_00722.png	BUSI_synth/synth1034/masks/synth_202_00722.png
+BUSI_synth/synth1034/images/synth_202_00723.png	BUSI_synth/synth1034/masks/synth_202_00723.png
+BUSI_synth/synth1034/images/synth_202_00724.png	BUSI_synth/synth1034/masks/synth_202_00724.png
+BUSI_synth/synth1034/images/synth_202_00725.png	BUSI_synth/synth1034/masks/synth_202_00725.png
+BUSI_synth/synth1034/images/synth_202_00726.png	BUSI_synth/synth1034/masks/synth_202_00726.png
+BUSI_synth/synth1034/images/synth_202_00727.png	BUSI_synth/synth1034/masks/synth_202_00727.png
+BUSI_synth/synth1034/images/synth_202_00728.png	BUSI_synth/synth1034/masks/synth_202_00728.png
+BUSI_synth/synth1034/images/synth_202_00729.png	BUSI_synth/synth1034/masks/synth_202_00729.png
+BUSI_synth/synth1034/images/synth_202_00730.png	BUSI_synth/synth1034/masks/synth_202_00730.png
+BUSI_synth/synth1034/images/synth_202_00731.png	BUSI_synth/synth1034/masks/synth_202_00731.png
+BUSI_synth/synth1034/images/synth_202_00732.png	BUSI_synth/synth1034/masks/synth_202_00732.png
+BUSI_synth/synth1034/images/synth_202_00733.png	BUSI_synth/synth1034/masks/synth_202_00733.png
+BUSI_synth/synth1034/images/synth_202_00734.png	BUSI_synth/synth1034/masks/synth_202_00734.png
+BUSI_synth/synth1034/images/synth_202_00735.png	BUSI_synth/synth1034/masks/synth_202_00735.png
+BUSI_synth/synth1034/images/synth_202_00736.png	BUSI_synth/synth1034/masks/synth_202_00736.png
+BUSI_synth/synth1034/images/synth_202_00737.png	BUSI_synth/synth1034/masks/synth_202_00737.png
+BUSI_synth/synth1034/images/synth_202_00738.png	BUSI_synth/synth1034/masks/synth_202_00738.png
+BUSI_synth/synth1034/images/synth_202_00739.png	BUSI_synth/synth1034/masks/synth_202_00739.png
+BUSI_synth/synth1034/images/synth_202_00740.png	BUSI_synth/synth1034/masks/synth_202_00740.png
+BUSI_synth/synth1034/images/synth_202_00741.png	BUSI_synth/synth1034/masks/synth_202_00741.png
+BUSI_synth/synth1034/images/synth_202_00742.png	BUSI_synth/synth1034/masks/synth_202_00742.png
+BUSI_synth/synth1034/images/synth_202_00743.png	BUSI_synth/synth1034/masks/synth_202_00743.png
+BUSI_synth/synth1034/images/synth_202_00744.png	BUSI_synth/synth1034/masks/synth_202_00744.png
+BUSI_synth/synth1034/images/synth_202_00745.png	BUSI_synth/synth1034/masks/synth_202_00745.png
+BUSI_synth/synth1034/images/synth_202_00746.png	BUSI_synth/synth1034/masks/synth_202_00746.png
+BUSI_synth/synth1034/images/synth_202_00747.png	BUSI_synth/synth1034/masks/synth_202_00747.png
+BUSI_synth/synth1034/images/synth_202_00748.png	BUSI_synth/synth1034/masks/synth_202_00748.png
+BUSI_synth/synth1034/images/synth_202_00749.png	BUSI_synth/synth1034/masks/synth_202_00749.png
+BUSI_synth/synth1034/images/synth_202_00750.png	BUSI_synth/synth1034/masks/synth_202_00750.png
+BUSI_synth/synth1034/images/synth_202_00751.png	BUSI_synth/synth1034/masks/synth_202_00751.png
+BUSI_synth/synth1034/images/synth_202_00752.png	BUSI_synth/synth1034/masks/synth_202_00752.png
+BUSI_synth/synth1034/images/synth_202_00753.png	BUSI_synth/synth1034/masks/synth_202_00753.png
+BUSI_synth/synth1034/images/synth_202_00754.png	BUSI_synth/synth1034/masks/synth_202_00754.png
+BUSI_synth/synth1034/images/synth_202_00755.png	BUSI_synth/synth1034/masks/synth_202_00755.png
+BUSI_synth/synth1034/images/synth_202_00756.png	BUSI_synth/synth1034/masks/synth_202_00756.png
+BUSI_synth/synth1034/images/synth_202_00757.png	BUSI_synth/synth1034/masks/synth_202_00757.png
+BUSI_synth/synth1034/images/synth_202_00758.png	BUSI_synth/synth1034/masks/synth_202_00758.png
+BUSI_synth/synth1034/images/synth_202_00759.png	BUSI_synth/synth1034/masks/synth_202_00759.png
+BUSI_synth/synth1034/images/synth_202_00760.png	BUSI_synth/synth1034/masks/synth_202_00760.png
+BUSI_synth/synth1034/images/synth_202_00761.png	BUSI_synth/synth1034/masks/synth_202_00761.png
+BUSI_synth/synth1034/images/synth_202_00762.png	BUSI_synth/synth1034/masks/synth_202_00762.png
+BUSI_synth/synth1034/images/synth_202_00763.png	BUSI_synth/synth1034/masks/synth_202_00763.png
+BUSI_synth/synth1034/images/synth_202_00764.png	BUSI_synth/synth1034/masks/synth_202_00764.png
+BUSI_synth/synth1034/images/synth_202_00765.png	BUSI_synth/synth1034/masks/synth_202_00765.png
+BUSI_synth/synth1034/images/synth_202_00766.png	BUSI_synth/synth1034/masks/synth_202_00766.png
+BUSI_synth/synth1034/images/synth_202_00767.png	BUSI_synth/synth1034/masks/synth_202_00767.png
+BUSI_synth/synth1034/images/synth_202_00768.png	BUSI_synth/synth1034/masks/synth_202_00768.png
+BUSI_synth/synth1034/images/synth_202_00769.png	BUSI_synth/synth1034/masks/synth_202_00769.png
+BUSI_synth/synth1034/images/synth_202_00770.png	BUSI_synth/synth1034/masks/synth_202_00770.png
+BUSI_synth/synth1034/images/synth_202_00771.png	BUSI_synth/synth1034/masks/synth_202_00771.png
+BUSI_synth/synth1034/images/synth_202_00772.png	BUSI_synth/synth1034/masks/synth_202_00772.png
+BUSI_synth/synth1034/images/synth_202_00773.png	BUSI_synth/synth1034/masks/synth_202_00773.png
+BUSI_synth/synth1034/images/synth_202_00774.png	BUSI_synth/synth1034/masks/synth_202_00774.png
+BUSI_synth/synth1034/images/synth_202_00775.png	BUSI_synth/synth1034/masks/synth_202_00775.png
+BUSI_synth/synth1034/images/synth_202_00776.png	BUSI_synth/synth1034/masks/synth_202_00776.png
+BUSI_synth/synth1034/images/synth_202_00777.png	BUSI_synth/synth1034/masks/synth_202_00777.png
+BUSI_synth/synth1034/images/synth_202_00778.png	BUSI_synth/synth1034/masks/synth_202_00778.png
+BUSI_synth/synth1034/images/synth_202_00779.png	BUSI_synth/synth1034/masks/synth_202_00779.png
+BUSI_synth/synth1034/images/synth_202_00780.png	BUSI_synth/synth1034/masks/synth_202_00780.png
+BUSI_synth/synth1034/images/synth_202_00781.png	BUSI_synth/synth1034/masks/synth_202_00781.png
+BUSI_synth/synth1034/images/synth_202_00782.png	BUSI_synth/synth1034/masks/synth_202_00782.png
+BUSI_synth/synth1034/images/synth_202_00783.png	BUSI_synth/synth1034/masks/synth_202_00783.png
+BUSI_synth/synth1034/images/synth_202_00784.png	BUSI_synth/synth1034/masks/synth_202_00784.png
+BUSI_synth/synth1034/images/synth_202_00785.png	BUSI_synth/synth1034/masks/synth_202_00785.png
+BUSI_synth/synth1034/images/synth_202_00786.png	BUSI_synth/synth1034/masks/synth_202_00786.png
+BUSI_synth/synth1034/images/synth_202_00787.png	BUSI_synth/synth1034/masks/synth_202_00787.png
+BUSI_synth/synth1034/images/synth_202_00788.png	BUSI_synth/synth1034/masks/synth_202_00788.png
+BUSI_synth/synth1034/images/synth_202_00789.png	BUSI_synth/synth1034/masks/synth_202_00789.png
+BUSI_synth/synth1034/images/synth_202_00790.png	BUSI_synth/synth1034/masks/synth_202_00790.png
+BUSI_synth/synth1034/images/synth_202_00791.png	BUSI_synth/synth1034/masks/synth_202_00791.png
+BUSI_synth/synth1034/images/synth_202_00792.png	BUSI_synth/synth1034/masks/synth_202_00792.png
+BUSI_synth/synth1034/images/synth_202_00793.png	BUSI_synth/synth1034/masks/synth_202_00793.png
+BUSI_synth/synth1034/images/synth_202_00794.png	BUSI_synth/synth1034/masks/synth_202_00794.png
+BUSI_synth/synth1034/images/synth_202_00795.png	BUSI_synth/synth1034/masks/synth_202_00795.png
+BUSI_synth/synth1034/images/synth_202_00796.png	BUSI_synth/synth1034/masks/synth_202_00796.png
+BUSI_synth/synth1034/images/synth_202_00797.png	BUSI_synth/synth1034/masks/synth_202_00797.png
+BUSI_synth/synth1034/images/synth_202_00798.png	BUSI_synth/synth1034/masks/synth_202_00798.png
+BUSI_synth/synth1034/images/synth_202_00799.png	BUSI_synth/synth1034/masks/synth_202_00799.png
+BUSI_synth/synth1034/images/synth_202_00800.png	BUSI_synth/synth1034/masks/synth_202_00800.png
+BUSI_synth/synth1034/images/synth_202_00801.png	BUSI_synth/synth1034/masks/synth_202_00801.png
+BUSI_synth/synth1034/images/synth_202_00802.png	BUSI_synth/synth1034/masks/synth_202_00802.png
+BUSI_synth/synth1034/images/synth_202_00803.png	BUSI_synth/synth1034/masks/synth_202_00803.png
+BUSI_synth/synth1034/images/synth_202_00804.png	BUSI_synth/synth1034/masks/synth_202_00804.png
+BUSI_synth/synth1034/images/synth_202_00805.png	BUSI_synth/synth1034/masks/synth_202_00805.png
+BUSI_synth/synth1034/images/synth_202_00806.png	BUSI_synth/synth1034/masks/synth_202_00806.png
+BUSI_synth/synth1034/images/synth_202_00807.png	BUSI_synth/synth1034/masks/synth_202_00807.png
+BUSI_synth/synth1034/images/synth_202_00808.png	BUSI_synth/synth1034/masks/synth_202_00808.png
+BUSI_synth/synth1034/images/synth_202_00809.png	BUSI_synth/synth1034/masks/synth_202_00809.png
+BUSI_synth/synth1034/images/synth_202_00810.png	BUSI_synth/synth1034/masks/synth_202_00810.png
+BUSI_synth/synth1034/images/synth_202_00811.png	BUSI_synth/synth1034/masks/synth_202_00811.png
+BUSI_synth/synth1034/images/synth_202_00812.png	BUSI_synth/synth1034/masks/synth_202_00812.png
+BUSI_synth/synth1034/images/synth_202_00813.png	BUSI_synth/synth1034/masks/synth_202_00813.png
+BUSI_synth/synth1034/images/synth_202_00814.png	BUSI_synth/synth1034/masks/synth_202_00814.png
+BUSI_synth/synth1034/images/synth_202_00815.png	BUSI_synth/synth1034/masks/synth_202_00815.png
+BUSI_synth/synth1034/images/synth_202_00816.png	BUSI_synth/synth1034/masks/synth_202_00816.png
+BUSI_synth/synth1034/images/synth_202_00817.png	BUSI_synth/synth1034/masks/synth_202_00817.png
+BUSI_synth/synth1034/images/synth_202_00818.png	BUSI_synth/synth1034/masks/synth_202_00818.png
+BUSI_synth/synth1034/images/synth_202_00819.png	BUSI_synth/synth1034/masks/synth_202_00819.png
+BUSI_synth/synth1034/images/synth_202_00820.png	BUSI_synth/synth1034/masks/synth_202_00820.png
+BUSI_synth/synth1034/images/synth_202_00821.png	BUSI_synth/synth1034/masks/synth_202_00821.png
+BUSI_synth/synth1034/images/synth_202_00822.png	BUSI_synth/synth1034/masks/synth_202_00822.png
+BUSI_synth/synth1034/images/synth_202_00823.png	BUSI_synth/synth1034/masks/synth_202_00823.png
+BUSI_synth/synth1034/images/synth_202_00824.png	BUSI_synth/synth1034/masks/synth_202_00824.png
+BUSI_synth/synth1034/images/synth_202_00825.png	BUSI_synth/synth1034/masks/synth_202_00825.png
+BUSI_synth/synth1034/images/synth_202_00826.png	BUSI_synth/synth1034/masks/synth_202_00826.png
+BUSI_synth/synth1034/images/synth_202_00827.png	BUSI_synth/synth1034/masks/synth_202_00827.png
+BUSI_synth/synth1034/images/synth_202_00828.png	BUSI_synth/synth1034/masks/synth_202_00828.png
+BUSI_synth/synth1034/images/synth_202_00829.png	BUSI_synth/synth1034/masks/synth_202_00829.png
+BUSI_synth/synth1034/images/synth_202_00830.png	BUSI_synth/synth1034/masks/synth_202_00830.png
+BUSI_synth/synth1034/images/synth_202_00831.png	BUSI_synth/synth1034/masks/synth_202_00831.png
+BUSI_synth/synth1034/images/synth_202_00832.png	BUSI_synth/synth1034/masks/synth_202_00832.png
+BUSI_synth/synth1034/images/synth_202_00833.png	BUSI_synth/synth1034/masks/synth_202_00833.png
+BUSI_synth/synth1034/images/synth_202_00834.png	BUSI_synth/synth1034/masks/synth_202_00834.png
+BUSI_synth/synth1034/images/synth_202_00835.png	BUSI_synth/synth1034/masks/synth_202_00835.png
+BUSI_synth/synth1034/images/synth_202_00836.png	BUSI_synth/synth1034/masks/synth_202_00836.png
+BUSI_synth/synth1034/images/synth_202_00837.png	BUSI_synth/synth1034/masks/synth_202_00837.png
+BUSI_synth/synth1034/images/synth_202_00838.png	BUSI_synth/synth1034/masks/synth_202_00838.png
+BUSI_synth/synth1034/images/synth_202_00839.png	BUSI_synth/synth1034/masks/synth_202_00839.png
+BUSI_synth/synth1034/images/synth_202_00840.png	BUSI_synth/synth1034/masks/synth_202_00840.png
+BUSI_synth/synth1034/images/synth_202_00841.png	BUSI_synth/synth1034/masks/synth_202_00841.png
+BUSI_synth/synth1034/images/synth_202_00842.png	BUSI_synth/synth1034/masks/synth_202_00842.png
+BUSI_synth/synth1034/images/synth_202_00843.png	BUSI_synth/synth1034/masks/synth_202_00843.png
+BUSI_synth/synth1034/images/synth_202_00844.png	BUSI_synth/synth1034/masks/synth_202_00844.png
+BUSI_synth/synth1034/images/synth_202_00845.png	BUSI_synth/synth1034/masks/synth_202_00845.png
+BUSI_synth/synth1034/images/synth_202_00846.png	BUSI_synth/synth1034/masks/synth_202_00846.png
+BUSI_synth/synth1034/images/synth_202_00847.png	BUSI_synth/synth1034/masks/synth_202_00847.png
+BUSI_synth/synth1034/images/synth_202_00848.png	BUSI_synth/synth1034/masks/synth_202_00848.png
+BUSI_synth/synth1034/images/synth_202_00849.png	BUSI_synth/synth1034/masks/synth_202_00849.png
+BUSI_synth/synth1034/images/synth_202_00850.png	BUSI_synth/synth1034/masks/synth_202_00850.png
+BUSI_synth/synth1034/images/synth_202_00851.png	BUSI_synth/synth1034/masks/synth_202_00851.png
+BUSI_synth/synth1034/images/synth_202_00852.png	BUSI_synth/synth1034/masks/synth_202_00852.png
+BUSI_synth/synth1034/images/synth_202_00853.png	BUSI_synth/synth1034/masks/synth_202_00853.png
+BUSI_synth/synth1034/images/synth_202_00854.png	BUSI_synth/synth1034/masks/synth_202_00854.png
+BUSI_synth/synth1034/images/synth_202_00855.png	BUSI_synth/synth1034/masks/synth_202_00855.png
+BUSI_synth/synth1034/images/synth_202_00856.png	BUSI_synth/synth1034/masks/synth_202_00856.png
+BUSI_synth/synth1034/images/synth_202_00857.png	BUSI_synth/synth1034/masks/synth_202_00857.png
+BUSI_synth/synth1034/images/synth_202_00858.png	BUSI_synth/synth1034/masks/synth_202_00858.png
+BUSI_synth/synth1034/images/synth_202_00859.png	BUSI_synth/synth1034/masks/synth_202_00859.png
+BUSI_synth/synth1034/images/synth_202_00860.png	BUSI_synth/synth1034/masks/synth_202_00860.png
+BUSI_synth/synth1034/images/synth_202_00861.png	BUSI_synth/synth1034/masks/synth_202_00861.png
+BUSI_synth/synth1034/images/synth_202_00862.png	BUSI_synth/synth1034/masks/synth_202_00862.png
+BUSI_synth/synth1034/images/synth_202_00863.png	BUSI_synth/synth1034/masks/synth_202_00863.png
+BUSI_synth/synth1034/images/synth_202_00864.png	BUSI_synth/synth1034/masks/synth_202_00864.png
+BUSI_synth/synth1034/images/synth_202_00865.png	BUSI_synth/synth1034/masks/synth_202_00865.png
+BUSI_synth/synth1034/images/synth_202_00866.png	BUSI_synth/synth1034/masks/synth_202_00866.png
+BUSI_synth/synth1034/images/synth_202_00867.png	BUSI_synth/synth1034/masks/synth_202_00867.png
+BUSI_synth/synth1034/images/synth_202_00868.png	BUSI_synth/synth1034/masks/synth_202_00868.png
+BUSI_synth/synth1034/images/synth_202_00869.png	BUSI_synth/synth1034/masks/synth_202_00869.png
+BUSI_synth/synth1034/images/synth_202_00870.png	BUSI_synth/synth1034/masks/synth_202_00870.png
+BUSI_synth/synth1034/images/synth_202_00871.png	BUSI_synth/synth1034/masks/synth_202_00871.png
+BUSI_synth/synth1034/images/synth_202_00872.png	BUSI_synth/synth1034/masks/synth_202_00872.png
+BUSI_synth/synth1034/images/synth_202_00873.png	BUSI_synth/synth1034/masks/synth_202_00873.png
+BUSI_synth/synth1034/images/synth_202_00874.png	BUSI_synth/synth1034/masks/synth_202_00874.png
+BUSI_synth/synth1034/images/synth_202_00875.png	BUSI_synth/synth1034/masks/synth_202_00875.png
+BUSI_synth/synth1034/images/synth_202_00876.png	BUSI_synth/synth1034/masks/synth_202_00876.png
+BUSI_synth/synth1034/images/synth_202_00877.png	BUSI_synth/synth1034/masks/synth_202_00877.png
+BUSI_synth/synth1034/images/synth_202_00878.png	BUSI_synth/synth1034/masks/synth_202_00878.png
+BUSI_synth/synth1034/images/synth_202_00879.png	BUSI_synth/synth1034/masks/synth_202_00879.png
+BUSI_synth/synth1034/images/synth_202_00880.png	BUSI_synth/synth1034/masks/synth_202_00880.png
+BUSI_synth/synth1034/images/synth_202_00881.png	BUSI_synth/synth1034/masks/synth_202_00881.png
+BUSI_synth/synth1034/images/synth_202_00882.png	BUSI_synth/synth1034/masks/synth_202_00882.png
+BUSI_synth/synth1034/images/synth_202_00883.png	BUSI_synth/synth1034/masks/synth_202_00883.png
+BUSI_synth/synth1034/images/synth_202_00884.png	BUSI_synth/synth1034/masks/synth_202_00884.png
+BUSI_synth/synth1034/images/synth_202_00885.png	BUSI_synth/synth1034/masks/synth_202_00885.png
+BUSI_synth/synth1034/images/synth_202_00886.png	BUSI_synth/synth1034/masks/synth_202_00886.png
+BUSI_synth/synth1034/images/synth_202_00887.png	BUSI_synth/synth1034/masks/synth_202_00887.png
+BUSI_synth/synth1034/images/synth_202_00888.png	BUSI_synth/synth1034/masks/synth_202_00888.png
+BUSI_synth/synth1034/images/synth_202_00889.png	BUSI_synth/synth1034/masks/synth_202_00889.png
+BUSI_synth/synth1034/images/synth_202_00890.png	BUSI_synth/synth1034/masks/synth_202_00890.png
+BUSI_synth/synth1034/images/synth_202_00891.png	BUSI_synth/synth1034/masks/synth_202_00891.png
+BUSI_synth/synth1034/images/synth_202_00892.png	BUSI_synth/synth1034/masks/synth_202_00892.png
+BUSI_synth/synth1034/images/synth_202_00893.png	BUSI_synth/synth1034/masks/synth_202_00893.png
+BUSI_synth/synth1034/images/synth_202_00894.png	BUSI_synth/synth1034/masks/synth_202_00894.png
+BUSI_synth/synth1034/images/synth_202_00895.png	BUSI_synth/synth1034/masks/synth_202_00895.png
+BUSI_synth/synth1034/images/synth_202_00896.png	BUSI_synth/synth1034/masks/synth_202_00896.png
+BUSI_synth/synth1034/images/synth_202_00897.png	BUSI_synth/synth1034/masks/synth_202_00897.png
+BUSI_synth/synth1034/images/synth_202_00898.png	BUSI_synth/synth1034/masks/synth_202_00898.png
+BUSI_synth/synth1034/images/synth_202_00899.png	BUSI_synth/synth1034/masks/synth_202_00899.png
+BUSI_synth/synth1034/images/synth_202_00900.png	BUSI_synth/synth1034/masks/synth_202_00900.png
+BUSI_synth/synth1034/images/synth_202_00901.png	BUSI_synth/synth1034/masks/synth_202_00901.png
+BUSI_synth/synth1034/images/synth_202_00902.png	BUSI_synth/synth1034/masks/synth_202_00902.png
+BUSI_synth/synth1034/images/synth_202_00903.png	BUSI_synth/synth1034/masks/synth_202_00903.png
+BUSI_synth/synth1034/images/synth_202_00904.png	BUSI_synth/synth1034/masks/synth_202_00904.png
+BUSI_synth/synth1034/images/synth_202_00905.png	BUSI_synth/synth1034/masks/synth_202_00905.png
+BUSI_synth/synth1034/images/synth_202_00906.png	BUSI_synth/synth1034/masks/synth_202_00906.png
+BUSI_synth/synth1034/images/synth_202_00907.png	BUSI_synth/synth1034/masks/synth_202_00907.png
+BUSI_synth/synth1034/images/synth_202_00908.png	BUSI_synth/synth1034/masks/synth_202_00908.png
+BUSI_synth/synth1034/images/synth_202_00909.png	BUSI_synth/synth1034/masks/synth_202_00909.png
+BUSI_synth/synth1034/images/synth_202_00910.png	BUSI_synth/synth1034/masks/synth_202_00910.png
+BUSI_synth/synth1034/images/synth_202_00911.png	BUSI_synth/synth1034/masks/synth_202_00911.png
+BUSI_synth/synth1034/images/synth_202_00912.png	BUSI_synth/synth1034/masks/synth_202_00912.png
+BUSI_synth/synth1034/images/synth_202_00913.png	BUSI_synth/synth1034/masks/synth_202_00913.png
+BUSI_synth/synth1034/images/synth_202_00914.png	BUSI_synth/synth1034/masks/synth_202_00914.png
+BUSI_synth/synth1034/images/synth_202_00915.png	BUSI_synth/synth1034/masks/synth_202_00915.png
+BUSI_synth/synth1034/images/synth_202_00916.png	BUSI_synth/synth1034/masks/synth_202_00916.png
+BUSI_synth/synth1034/images/synth_202_00917.png	BUSI_synth/synth1034/masks/synth_202_00917.png
+BUSI_synth/synth1034/images/synth_202_00918.png	BUSI_synth/synth1034/masks/synth_202_00918.png
+BUSI_synth/synth1034/images/synth_202_00919.png	BUSI_synth/synth1034/masks/synth_202_00919.png
+BUSI_synth/synth1034/images/synth_202_00920.png	BUSI_synth/synth1034/masks/synth_202_00920.png
+BUSI_synth/synth1034/images/synth_202_00921.png	BUSI_synth/synth1034/masks/synth_202_00921.png
+BUSI_synth/synth1034/images/synth_202_00922.png	BUSI_synth/synth1034/masks/synth_202_00922.png
+BUSI_synth/synth1034/images/synth_202_00923.png	BUSI_synth/synth1034/masks/synth_202_00923.png
+BUSI_synth/synth1034/images/synth_202_00924.png	BUSI_synth/synth1034/masks/synth_202_00924.png
+BUSI_synth/synth1034/images/synth_202_00925.png	BUSI_synth/synth1034/masks/synth_202_00925.png
+BUSI_synth/synth1034/images/synth_202_00926.png	BUSI_synth/synth1034/masks/synth_202_00926.png
+BUSI_synth/synth1034/images/synth_202_00927.png	BUSI_synth/synth1034/masks/synth_202_00927.png
+BUSI_synth/synth1034/images/synth_202_00928.png	BUSI_synth/synth1034/masks/synth_202_00928.png
+BUSI_synth/synth1034/images/synth_202_00929.png	BUSI_synth/synth1034/masks/synth_202_00929.png
+BUSI_synth/synth1034/images/synth_202_00930.png	BUSI_synth/synth1034/masks/synth_202_00930.png
+BUSI_synth/synth1034/images/synth_202_00931.png	BUSI_synth/synth1034/masks/synth_202_00931.png
+BUSI_synth/synth1034/images/synth_202_00932.png	BUSI_synth/synth1034/masks/synth_202_00932.png
+BUSI_synth/synth1034/images/synth_202_00933.png	BUSI_synth/synth1034/masks/synth_202_00933.png
+BUSI_synth/synth1034/images/synth_202_00934.png	BUSI_synth/synth1034/masks/synth_202_00934.png
+BUSI_synth/synth1034/images/synth_202_00935.png	BUSI_synth/synth1034/masks/synth_202_00935.png
+BUSI_synth/synth1034/images/synth_202_00936.png	BUSI_synth/synth1034/masks/synth_202_00936.png
+BUSI_synth/synth1034/images/synth_202_00937.png	BUSI_synth/synth1034/masks/synth_202_00937.png
+BUSI_synth/synth1034/images/synth_202_00938.png	BUSI_synth/synth1034/masks/synth_202_00938.png
+BUSI_synth/synth1034/images/synth_202_00939.png	BUSI_synth/synth1034/masks/synth_202_00939.png
+BUSI_synth/synth1034/images/synth_202_00940.png	BUSI_synth/synth1034/masks/synth_202_00940.png
+BUSI_synth/synth1034/images/synth_202_00941.png	BUSI_synth/synth1034/masks/synth_202_00941.png
+BUSI_synth/synth1034/images/synth_202_00942.png	BUSI_synth/synth1034/masks/synth_202_00942.png
+BUSI_synth/synth1034/images/synth_202_00943.png	BUSI_synth/synth1034/masks/synth_202_00943.png
+BUSI_synth/synth1034/images/synth_202_00944.png	BUSI_synth/synth1034/masks/synth_202_00944.png
+BUSI_synth/synth1034/images/synth_202_00945.png	BUSI_synth/synth1034/masks/synth_202_00945.png
+BUSI_synth/synth1034/images/synth_202_00946.png	BUSI_synth/synth1034/masks/synth_202_00946.png
+BUSI_synth/synth1034/images/synth_202_00947.png	BUSI_synth/synth1034/masks/synth_202_00947.png
+BUSI_synth/synth1034/images/synth_202_00948.png	BUSI_synth/synth1034/masks/synth_202_00948.png
+BUSI_synth/synth1034/images/synth_202_00949.png	BUSI_synth/synth1034/masks/synth_202_00949.png
+BUSI_synth/synth1034/images/synth_202_00950.png	BUSI_synth/synth1034/masks/synth_202_00950.png
+BUSI_synth/synth1034/images/synth_202_00951.png	BUSI_synth/synth1034/masks/synth_202_00951.png
+BUSI_synth/synth1034/images/synth_202_00952.png	BUSI_synth/synth1034/masks/synth_202_00952.png
+BUSI_synth/synth1034/images/synth_202_00953.png	BUSI_synth/synth1034/masks/synth_202_00953.png
+BUSI_synth/synth1034/images/synth_202_00954.png	BUSI_synth/synth1034/masks/synth_202_00954.png
+BUSI_synth/synth1034/images/synth_202_00955.png	BUSI_synth/synth1034/masks/synth_202_00955.png
+BUSI_synth/synth1034/images/synth_202_00956.png	BUSI_synth/synth1034/masks/synth_202_00956.png
+BUSI_synth/synth1034/images/synth_202_00957.png	BUSI_synth/synth1034/masks/synth_202_00957.png
+BUSI_synth/synth1034/images/synth_202_00958.png	BUSI_synth/synth1034/masks/synth_202_00958.png
+BUSI_synth/synth1034/images/synth_202_00959.png	BUSI_synth/synth1034/masks/synth_202_00959.png
+BUSI_synth/synth1034/images/synth_202_00960.png	BUSI_synth/synth1034/masks/synth_202_00960.png
+BUSI_synth/synth1034/images/synth_202_00961.png	BUSI_synth/synth1034/masks/synth_202_00961.png
+BUSI_synth/synth1034/images/synth_202_00962.png	BUSI_synth/synth1034/masks/synth_202_00962.png
+BUSI_synth/synth1034/images/synth_202_00963.png	BUSI_synth/synth1034/masks/synth_202_00963.png
+BUSI_synth/synth1034/images/synth_202_00964.png	BUSI_synth/synth1034/masks/synth_202_00964.png
+BUSI_synth/synth1034/images/synth_202_00965.png	BUSI_synth/synth1034/masks/synth_202_00965.png
+BUSI_synth/synth1034/images/synth_202_00966.png	BUSI_synth/synth1034/masks/synth_202_00966.png
+BUSI_synth/synth1034/images/synth_202_00967.png	BUSI_synth/synth1034/masks/synth_202_00967.png
+BUSI_synth/synth1034/images/synth_202_00968.png	BUSI_synth/synth1034/masks/synth_202_00968.png
+BUSI_synth/synth1034/images/synth_202_00969.png	BUSI_synth/synth1034/masks/synth_202_00969.png
+BUSI_synth/synth1034/images/synth_202_00970.png	BUSI_synth/synth1034/masks/synth_202_00970.png
+BUSI_synth/synth1034/images/synth_202_00971.png	BUSI_synth/synth1034/masks/synth_202_00971.png
+BUSI_synth/synth1034/images/synth_202_00972.png	BUSI_synth/synth1034/masks/synth_202_00972.png
+BUSI_synth/synth1034/images/synth_202_00973.png	BUSI_synth/synth1034/masks/synth_202_00973.png
+BUSI_synth/synth1034/images/synth_202_00974.png	BUSI_synth/synth1034/masks/synth_202_00974.png
+BUSI_synth/synth1034/images/synth_202_00975.png	BUSI_synth/synth1034/masks/synth_202_00975.png
+BUSI_synth/synth1034/images/synth_202_00976.png	BUSI_synth/synth1034/masks/synth_202_00976.png
+BUSI_synth/synth1034/images/synth_202_00977.png	BUSI_synth/synth1034/masks/synth_202_00977.png
+BUSI_synth/synth1034/images/synth_202_00978.png	BUSI_synth/synth1034/masks/synth_202_00978.png
+BUSI_synth/synth1034/images/synth_202_00979.png	BUSI_synth/synth1034/masks/synth_202_00979.png
+BUSI_synth/synth1034/images/synth_202_00980.png	BUSI_synth/synth1034/masks/synth_202_00980.png
+BUSI_synth/synth1034/images/synth_202_00981.png	BUSI_synth/synth1034/masks/synth_202_00981.png
+BUSI_synth/synth1034/images/synth_202_00982.png	BUSI_synth/synth1034/masks/synth_202_00982.png
+BUSI_synth/synth1034/images/synth_202_00983.png	BUSI_synth/synth1034/masks/synth_202_00983.png
+BUSI_synth/synth1034/images/synth_202_00984.png	BUSI_synth/synth1034/masks/synth_202_00984.png
+BUSI_synth/synth1034/images/synth_202_00985.png	BUSI_synth/synth1034/masks/synth_202_00985.png
+BUSI_synth/synth1034/images/synth_202_00986.png	BUSI_synth/synth1034/masks/synth_202_00986.png
+BUSI_synth/synth1034/images/synth_202_00987.png	BUSI_synth/synth1034/masks/synth_202_00987.png
+BUSI_synth/synth1034/images/synth_202_00988.png	BUSI_synth/synth1034/masks/synth_202_00988.png
+BUSI_synth/synth1034/images/synth_202_00989.png	BUSI_synth/synth1034/masks/synth_202_00989.png
+BUSI_synth/synth1034/images/synth_202_00990.png	BUSI_synth/synth1034/masks/synth_202_00990.png
+BUSI_synth/synth1034/images/synth_202_00991.png	BUSI_synth/synth1034/masks/synth_202_00991.png
+BUSI_synth/synth1034/images/synth_202_00992.png	BUSI_synth/synth1034/masks/synth_202_00992.png
+BUSI_synth/synth1034/images/synth_202_00993.png	BUSI_synth/synth1034/masks/synth_202_00993.png
+BUSI_synth/synth1034/images/synth_202_00994.png	BUSI_synth/synth1034/masks/synth_202_00994.png
+BUSI_synth/synth1034/images/synth_202_00995.png	BUSI_synth/synth1034/masks/synth_202_00995.png
+BUSI_synth/synth1034/images/synth_202_00996.png	BUSI_synth/synth1034/masks/synth_202_00996.png
+BUSI_synth/synth1034/images/synth_202_00997.png	BUSI_synth/synth1034/masks/synth_202_00997.png
+BUSI_synth/synth1034/images/synth_202_00998.png	BUSI_synth/synth1034/masks/synth_202_00998.png
+BUSI_synth/synth1034/images/synth_202_00999.png	BUSI_synth/synth1034/masks/synth_202_00999.png
+BUSI_synth/synth1034/images/synth_202_01000.png	BUSI_synth/synth1034/masks/synth_202_01000.png
+BUSI_synth/synth1034/images/synth_202_01001.png	BUSI_synth/synth1034/masks/synth_202_01001.png
+BUSI_synth/synth1034/images/synth_202_01002.png	BUSI_synth/synth1034/masks/synth_202_01002.png
+BUSI_synth/synth1034/images/synth_202_01003.png	BUSI_synth/synth1034/masks/synth_202_01003.png
+BUSI_synth/synth1034/images/synth_202_01004.png	BUSI_synth/synth1034/masks/synth_202_01004.png
+BUSI_synth/synth1034/images/synth_202_01005.png	BUSI_synth/synth1034/masks/synth_202_01005.png
+BUSI_synth/synth1034/images/synth_202_01006.png	BUSI_synth/synth1034/masks/synth_202_01006.png
+BUSI_synth/synth1034/images/synth_202_01007.png	BUSI_synth/synth1034/masks/synth_202_01007.png
+BUSI_synth/synth1034/images/synth_202_01008.png	BUSI_synth/synth1034/masks/synth_202_01008.png
+BUSI_synth/synth1034/images/synth_202_01009.png	BUSI_synth/synth1034/masks/synth_202_01009.png
+BUSI_synth/synth1034/images/synth_202_01010.png	BUSI_synth/synth1034/masks/synth_202_01010.png
+BUSI_synth/synth1034/images/synth_202_01011.png	BUSI_synth/synth1034/masks/synth_202_01011.png
+BUSI_synth/synth1034/images/synth_202_01012.png	BUSI_synth/synth1034/masks/synth_202_01012.png
+BUSI_synth/synth1034/images/synth_202_01013.png	BUSI_synth/synth1034/masks/synth_202_01013.png
+BUSI_synth/synth1034/images/synth_202_01014.png	BUSI_synth/synth1034/masks/synth_202_01014.png
+BUSI_synth/synth1034/images/synth_202_01015.png	BUSI_synth/synth1034/masks/synth_202_01015.png
+BUSI_synth/synth1034/images/synth_202_01016.png	BUSI_synth/synth1034/masks/synth_202_01016.png
+BUSI_synth/synth1034/images/synth_202_01017.png	BUSI_synth/synth1034/masks/synth_202_01017.png
+BUSI_synth/synth1034/images/synth_202_01018.png	BUSI_synth/synth1034/masks/synth_202_01018.png
+BUSI_synth/synth1034/images/synth_202_01019.png	BUSI_synth/synth1034/masks/synth_202_01019.png
+BUSI_synth/synth1034/images/synth_202_01020.png	BUSI_synth/synth1034/masks/synth_202_01020.png
+BUSI_synth/synth1034/images/synth_202_01021.png	BUSI_synth/synth1034/masks/synth_202_01021.png
+BUSI_synth/synth1034/images/synth_202_01022.png	BUSI_synth/synth1034/masks/synth_202_01022.png
+BUSI_synth/synth1034/images/synth_202_01023.png	BUSI_synth/synth1034/masks/synth_202_01023.png
+BUSI_synth/synth1034/images/synth_202_01024.png	BUSI_synth/synth1034/masks/synth_202_01024.png
+BUSI_synth/synth1034/images/synth_202_01025.png	BUSI_synth/synth1034/masks/synth_202_01025.png
+BUSI_synth/synth1034/images/synth_202_01026.png	BUSI_synth/synth1034/masks/synth_202_01026.png
+BUSI_synth/synth1034/images/synth_202_01027.png	BUSI_synth/synth1034/masks/synth_202_01027.png
+BUSI_synth/synth1034/images/synth_202_01028.png	BUSI_synth/synth1034/masks/synth_202_01028.png
+BUSI_synth/synth1034/images/synth_202_01029.png	BUSI_synth/synth1034/masks/synth_202_01029.png
+BUSI_synth/synth1034/images/synth_202_01030.png	BUSI_synth/synth1034/masks/synth_202_01030.png
+BUSI_synth/synth1034/images/synth_202_01031.png	BUSI_synth/synth1034/masks/synth_202_01031.png
+BUSI_synth/synth1034/images/synth_202_01032.png	BUSI_synth/synth1034/masks/synth_202_01032.png
+BUSI_synth/synth1034/images/synth_202_01033.png	BUSI_synth/synth1034/masks/synth_202_01033.png

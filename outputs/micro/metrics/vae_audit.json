@@ -1,0 +1,26 @@
+{
+  "reconstruction": {
+    "n": 64,
+    "ssim_mean": 0.3588530186098069,
+    "ssim_std": 0.06520210610630772,
+    "psnr_mean": 15.453064978122711,
+    "psnr_std": 1.6132226244585979,
+    "l1_mean": 0.1338421164546162,
+    "l1_std": 0.02722309587605506
+  },
+  "synthetic": {
+    "n_audited": 128,
+    "nn_train_l2_mean": 8.012869834899902,
+    "nn_train_l2_max": 12.236899375915527,
+    "nn_test_l2_mean": 8.58724308013916,
+    "nn_test_l2_min": 6.474168300628662,
+    "nn_train_ssim_mean": 0.41077852342277765,
+    "nn_train_ssim_max": 0.5092359781265259,
+    "nn_test_ssim_mean": 0.3871681303717196,
+    "nn_test_ssim_max": 0.4832654893398285,
+    "pairwise_l2_mean": 9.6080961227417,
+    "pairwise_l2_min": 1.940812110900879,
+    "gray_mean": 0.30627885460853577,
+    "train_gray_mean": 0.3310473561286926
+  }
+}

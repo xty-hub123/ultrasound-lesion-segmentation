@@ -1,0 +1,336 @@
+{
+  "summaries": {
+    "busi": {
+      "dataset": "busi",
+      "n": 66,
+      "mean_delta_dice": 0.033178,
+      "median_delta_dice": 0.007369500000000029,
+      "std_delta_dice": 0.15873102618115675,
+      "mean_delta_hd95": -5.999791257575757,
+      "median_delta_hd95": -0.0787104999999999,
+      "wilcoxon_dice_stat": 823.0,
+      "wilcoxon_dice_p": 0.07113213791838456,
+      "wilcoxon_hd95_stat": 864.0,
+      "wilcoxon_hd95_p": 0.23919386281484356,
+      "improved_002": 26,
+      "degraded_002": 15,
+      "stable_002": 25,
+      "improved_005": 22,
+      "degraded_005": 10,
+      "spearman_area_rho": -0.10894478655672689,
+      "spearman_area_p": 0.3838870154018271,
+      "spearman_token_rho": -0.10270390770734149,
+      "spearman_token_p": 0.41187321166080304,
+      "groups": [
+        {
+          "group": "小 (<1%)",
+          "n": 4,
+          "mean_delta": 0.011711,
+          "std_delta": 0.015530535728042328,
+          "median_delta": 0.008120000000000016,
+          "improved": 1,
+          "degraded": 0
+        },
+        {
+          "group": "中 (1-10%)",
+          "n": 35,
+          "mean_delta": 0.05711248571428572,
+          "std_delta": 0.17967640826503029,
+          "median_delta": 0.009077000000000002,
+          "improved": 16,
+          "degraded": 6
+        },
+        {
+          "group": "大 (≥10%)",
+          "n": 27,
+          "mean_delta": 0.005332111111111108,
+          "std_delta": 0.13819086353783788,
+          "median_delta": -0.0068669999999999565,
+          "improved": 9,
+          "degraded": 9
+        }
+      ],
+      "top_improved": [
+        {
+          "name": "benign (256)",
+          "delta_dice": 0.40920999999999996,
+          "base_dice": 0.110391,
+          "new_dice": 0.519601,
+          "area_frac": 0.0959014892578125,
+          "token_occ": 34
+        },
+        {
+          "name": "benign (225)",
+          "delta_dice": 0.3761479999999999,
+          "base_dice": 0.51314,
+          "new_dice": 0.889288,
+          "area_frac": 0.044921875,
+          "token_occ": 22
+        },
+        {
+          "name": "benign (292)",
+          "delta_dice": 0.37488699999999997,
+          "base_dice": 0.536093,
+          "new_dice": 0.91098,
+          "area_frac": 0.0404815673828125,
+          "token_occ": 18
+        },
+        {
+          "name": "malignant (136)",
+          "delta_dice": 0.356714,
+          "base_dice": 0.426582,
+          "new_dice": 0.783296,
+          "area_frac": 0.0779876708984375,
+          "token_occ": 34
+        },
+        {
+          "name": "malignant (108)",
+          "delta_dice": 0.330252,
+          "base_dice": 0.0751,
+          "new_dice": 0.405352,
+          "area_frac": 0.1580963134765625,
+          "token_occ": 57
+        }
+      ],
+      "top_degraded": [
+        {
+          "name": "benign (199)",
+          "delta_dice": -0.393169,
+          "base_dice": 0.393169,
+          "new_dice": 0.0,
+          "area_frac": 0.185760498046875,
+          "token_occ": 60
+        },
+        {
+          "name": "benign (377)",
+          "delta_dice": -0.355174,
+          "base_dice": 0.723097,
+          "new_dice": 0.367923,
+          "area_frac": 0.021881103515625,
+          "token_occ": 11
+        },
+        {
+          "name": "benign (394)",
+          "delta_dice": -0.307345,
+          "base_dice": 0.448442,
+          "new_dice": 0.141097,
+          "area_frac": 0.0372314453125,
+          "token_occ": 17
+        },
+        {
+          "name": "benign (163)",
+          "delta_dice": -0.257995,
+          "base_dice": 0.70322,
+          "new_dice": 0.445225,
+          "area_frac": 0.01019287109375,
+          "token_occ": 8
+        },
+        {
+          "name": "benign (422)",
+          "delta_dice": -0.212163,
+          "base_dice": 0.650469,
+          "new_dice": 0.438306,
+          "area_frac": 0.183502197265625,
+          "token_occ": 66
+        }
+      ]
+    },
+    "tn3k": {
+      "dataset": "tn3k",
+      "n": 614,
+      "mean_delta_dice": 0.01867665472312703,
+      "median_delta_dice": 0.004200499999999996,
+      "std_delta_dice": 0.1481711261124239,
+      "mean_delta_hd95": -11.463959654723126,
+      "median_delta_hd95": -0.6213204999999999,
+      "wilcoxon_dice_stat": 76809.5,
+      "wilcoxon_dice_p": 0.0002760877577311855,
+      "wilcoxon_hd95_stat": 65300.5,
+      "wilcoxon_hd95_p": 4.9537737614240026e-08,
+      "improved_002": 225,
+      "degraded_002": 158,
+      "stable_002": 231,
+      "improved_005": 141,
+      "degraded_005": 90,
+      "spearman_area_rho": 0.08769840180038603,
+      "spearman_area_p": 0.029792332225474193,
+      "spearman_token_rho": 0.08570762605217166,
+      "spearman_token_p": 0.03372604701734247,
+      "groups": [
+        {
+          "group": "小 (<1%)",
+          "n": 53,
+          "mean_delta": 0.03941641509433963,
+          "std_delta": 0.3107596134311259,
+          "median_delta": 0.0,
+          "improved": 22,
+          "degraded": 21
+        },
+        {
+          "group": "中 (1-10%)",
+          "n": 316,
+          "mean_delta": 0.018673509493670883,
+          "std_delta": 0.13492565284391056,
+          "median_delta": 0.003471000000000002,
+          "improved": 111,
+          "degraded": 85
+        },
+        {
+          "group": "大 (≥10%)",
+          "n": 245,
+          "mean_delta": 0.014194151020408158,
+          "std_delta": 0.1046897629931168,
+          "median_delta": 0.006857000000000002,
+          "improved": 92,
+          "degraded": 52
+        }
+      ],
+      "top_improved": [
+        {
+          "name": "test0460",
+          "delta_dice": 0.84507,
+          "base_dice": 0.0,
+          "new_dice": 0.84507,
+          "area_frac": 0.0051116943359375,
+          "token_occ": 6
+        },
+        {
+          "name": "test0030",
+          "delta_dice": 0.7118180000000001,
+          "base_dice": 0.204761,
+          "new_dice": 0.916579,
+          "area_frac": 0.007720947265625,
+          "token_occ": 7
+        },
+        {
+          "name": "test0346",
+          "delta_dice": 0.709042,
+          "base_dice": 0.0,
+          "new_dice": 0.709042,
+          "area_frac": 0.00604248046875,
+          "token_occ": 4
+        },
+        {
+          "name": "test0181",
+          "delta_dice": 0.707412,
+          "base_dice": 0.0,
+          "new_dice": 0.707412,
+          "area_frac": 0.00750732421875,
+          "token_occ": 6
+        },
+        {
+          "name": "test0143",
+          "delta_dice": 0.625631,
+          "base_dice": 0.151886,
+          "new_dice": 0.777517,
+          "area_frac": 0.0823974609375,
+          "token_occ": 33
+        }
+      ],
+      "top_degraded": [
+        {
+          "name": "test0186",
+          "delta_dice": -0.721822,
+          "base_dice": 0.863287,
+          "new_dice": 0.141465,
+          "area_frac": 0.0043182373046875,
+          "token_occ": 4
+        },
+        {
+          "name": "test0276",
+          "delta_dice": -0.5774579999999999,
+          "base_dice": 0.682927,
+          "new_dice": 0.105469,
+          "area_frac": 0.0025177001953125,
+          "token_occ": 4
+        },
+        {
+          "name": "test0095",
+          "delta_dice": -0.570155,
+          "base_dice": 0.895238,
+          "new_dice": 0.325083,
+          "area_frac": 0.0030059814453125,
+          "token_occ": 3
+        },
+        {
+          "name": "test0463",
+          "delta_dice": -0.487603,
+          "base_dice": 0.487603,
+          "new_dice": 0.0,
+          "area_frac": 0.0057220458984375,
+          "token_occ": 5
+        },
+        {
+          "name": "test0041",
+          "delta_dice": -0.482816,
+          "base_dice": 0.90429,
+          "new_dice": 0.421474,
+          "area_frac": 0.1304931640625,
+          "token_occ": 44
+        }
+      ]
+    }
+  },
+  "cost": {
+    "unet_busi": {
+      "params_m": 31.037633,
+      "inference_ms_per_image": 9.401774291992188,
+      "epochs": 96,
+      "train_min": 13.448333333333318
+    },
+    "attunet_busi": {
+      "params_m": 31.389165,
+      "inference_ms_per_image": 10.403612060546875,
+      "epochs": 123,
+      "train_min": 19.70166666666668
+    },
+    "tunet_busi": {
+      "params_m": 32.617921,
+      "inference_ms_per_image": 10.774052734375,
+      "epochs": 142,
+      "train_min": 21.29833333333334
+    },
+    "unet_tn3k": {
+      "params_m": 31.037633,
+      "inference_ms_per_image": 9.271009521484375,
+      "epochs": 134,
+      "train_min": 80.67333333333332
+    },
+    "attunet_tn3k": {
+      "params_m": 31.389165,
+      "inference_ms_per_image": 10.3821923828125,
+      "epochs": 135,
+      "train_min": 90.47333333333333
+    },
+    "tunet_tn3k": {
+      "params_m": 32.617921,
+      "inference_ms_per_image": 10.730516357421875,
+      "epochs": 102,
+      "train_min": 63.99666666666672
+    },
+    "tunet1l_tn3k": {
+      "params_m": 32.090817,
+      "inference_ms_per_image": 10.526827392578125,
+      "epochs": 150,
+      "train_min": 91.82499999999997
+    },
+    "tunet4l_tn3k": {
+      "params_m": 33.672129,
+      "inference_ms_per_image": 12.3677490234375,
+      "epochs": 39,
+      "train_min": 24.801666666666673
+    },
+    "tunetnopos_tn3k": {
+      "params_m": 32.617921,
+      "inference_ms_per_image": 9.599856567382812,
+      "epochs": 150,
+      "train_min": 91.83499999999997
+    },
+    "convcap_tn3k": {
+      "params_m": 32.628033,
+      "inference_ms_per_image": 9.482014770507812,
+      "epochs": 140,
+      "train_min": 85.74166666666659
+    }
+  }
+}

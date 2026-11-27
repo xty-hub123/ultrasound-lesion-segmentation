@@ -5,6 +5,9 @@
 在乳腺超声（BUSI）与甲状腺超声（TN3K）两个数据集上，训练并评估
 **U-Net** 与 **Attention U-Net** 两个 CNN 模型（2 模型 × 2 数据集 = 4 组实验）。
 
+> PBL3（课程后续任务：单元 C Transformer 瓶颈；微单元 B 生成式增强）见
+> [README_Transformer.md](README_Transformer.md)。
+
 ## 实验设计
 
 | 项目 | 说明 |
@@ -171,3 +174,120 @@ tail -f outputs/logs/run_all.log   # 查看进度
 **参考基线（文献值，划分可能不同，仅作参照）**：
 - BUSI：SOTA 级 Dice ≈ 80%（DCCE-UNet 79.85%；UESA-Net 73.44%）
 - TN3K：SOTA 级 Dice ≈ 89%~91%（DCCE-UNet 89.29%；UESA-Net 91.39%）
+
+---
+
+# PBL3：Transformer 瓶颈单元（追加实验）
+
+本部分对应课程后续任务“单元 C：Transformer”，复用前期超声分割数据与 CNN 基线，
+只引入 **Transformer Encoder** 一类新模型，回答一个具体问题。
+
+## 核心问题与假设
+
+**问题**：在相同数据、划分、随机种子与训练预算下，把 Transformer Encoder 作为
+U-Net 1/16 瓶颈的残差分支，能否稳定提升超声病灶分割？收益来自全局注意力本身，
+还是仅仅来自参数增加？在什么数据量/病灶大小条件下有效？代价多大？
+
+**假设**：
+- H1：数据量更大的 TN3K 上收益更明显；BUSI（517 张训练）上可能持平或退化。
+- H2：收益不能只归因于参数增加；参数匹配的卷积瓶颈对照应明显弱于 Transformer。
+- H3：1/16 瓶颈把图像压缩为 16×16=256 个 token，小结节只占少数 token，存在
+  “token 稀释”；小病灶的 ΔDice 可能更低，甚至退化。
+
+## 与前期工作的衔接
+
+- 数据与划分完全复用：`data/splits/{busi,tn3k}_{train,val,test}.txt`，seed=42。
+- 训练协议完全一致：256×256、ImageNet 归一化、BCEWithLogits + Soft Dice、
+  Adam(1e-3) + 余弦退火、150 epochs、早停 patience=30、batch 16、AMP。
+- CNN 基线直接复用前期结果：U-Net（BUSI Dice 0.7490 / TN3K 0.8138）、
+  Attention U-Net（0.7564 / 0.8217）。
+- 公平性：T-UNet 的编码器、解码器、跳跃连接与 U-Net 完全相同，唯一改动是
+  1/16 瓶颈的 Transformer 残差分支。
+
+## 模型改动
+
+`src/models.py` 新增：
+
+- `TransformerBottleneck`：1×1 投影到 `d_model=256` → 展平为 16×16=256 个 token
+  → 固定 2D 正弦位置编码 → 2 层 Pre-LN Transformer Encoder（4 头自注意力，
+  FFN 512，dropout 0.1）→ 投影回 1024 通道 → **残差相加** `x + Transformer(x)`。
+- `ConvCapacityBottleneck`：参数匹配的 `1×1 → 3×3 → 1×1` 残差卷积对照，
+  dropout 与 Transformer 分支一致（0.1），用于区分“全局注意力”与
+  “单纯增加参数/深度”的贡献。
+- 参数量：U-Net 31.04M；T-UNet 32.62M（+1.58M）；卷积容量对照 32.63M
+  （+1.59M，与 T-UNet 相差 <1%）。
+
+## 实验矩阵
+
+| 标签 | 数据集 | 模型 | 说明 |
+|---|---|---|---|
+| `tunet_busi` | BUSI | T-UNet | 主实验：小数据条件 |
+| `tunet_tn3k` | TN3K | T-UNet | 主实验：较大数据条件 |
+| `tunet1l_tn3k` | TN3K | T-UNet 1 层 | 深度消融 |
+| `tunet4l_tn3k` | TN3K | T-UNet 4 层 | 深度消融 |
+| `tunetnopos_tn3k` | TN3K | T-UNet 无位置编码 | 位置编码消融 |
+| `convcap_tn3k` | TN3K | 卷积容量对照 | 排除“参数增加”解释 |
+
+所有新模型均从头训练，不使用预训练权重，避免“结构 vs 预训练”混淆。
+
+## 运行与复现
+
+```bash
+# 推荐：自动选择本机 deepcre_tpm 环境；也可显式指定 PYTHON
+PYTHON=/home/xiatianyu/miniforge3/envs/deepcre_tpm/bin/python \
+  bash run_transformer.sh
+```
+
+单组命令示例：
+
+```bash
+python src/train.py --dataset tn3k --model tunet --tag tunet_tn3k
+python src/train.py --dataset tn3k --model tunet --tf-layers 1 --tag tunet1l_tn3k
+python src/train.py --dataset tn3k --model tunet --tf-layers 4 --tag tunet4l_tn3k
+python src/train.py --dataset tn3k --model tunet --no-pos-enc --tag tunetnopos_tn3k
+python src/train.py --dataset tn3k --model convcap --tag convcap_tn3k
+python src/evaluate.py --checkpoint outputs/checkpoints/tunet_tn3k_best.pth
+python src/summarize_transformer.py
+python src/make_figures_transformer.py
+python src/analyze_transformer.py
+```
+
+输出：
+
+```
+outputs/checkpoints/{tag}_best.pth     # 权重（含完整 args，评估时可重建模型）
+outputs/logs/{tag}.csv                 # 逐 epoch 日志
+outputs/metrics/{tag}_test_summary.json
+outputs/metrics/{tag}_test_per_image.csv
+outputs/metrics/transformer_comparison_table.md
+outputs/metrics/transformer_comparison.json
+outputs/metrics/transformer_analysis.json
+outputs/figures/transformer_*.png
+```
+
+## 深入分析
+
+- **主结果**：Dice / IoU / HD95 / SE / SP / ACC；参数量、训练时间、单图推理时间。
+- **配对统计**：逐图 ΔDice 的 Wilcoxon 符号秩检验；提升/退化图像计数。
+- **分组分析**：按病灶面积占比（<1%、1–10%、≥10%）分组，比较 ΔDice。
+- **token 稀释**：统计每个病灶在 16×16 网格中占用的 token 数，计算其与 ΔDice 的
+  Spearman 相关。
+- **注意力可视化**：展示瓶颈层平均注意力在 16×16 空间上的分布，并叠加原图。
+- **典型案例**：提升最多、退化最多、接近中位的测试图像，对比 U-Net/T-UNet 预测。
+- **消融**：1 层 vs 2 层 vs 4 层、有无位置编码、参数匹配卷积对照。
+
+## 微单元（M1）
+
+生成式数据增强的 1 页文献+方案分析见
+[`docs/微单元_生成式数据增强方案.md`](docs/微单元_生成式数据增强方案.md)。
+
+## 新增文件
+
+```
+src/summarize_transformer.py     # 指标/参数量/训练时间汇总
+src/make_figures_transformer.py  # 架构、主结果、消融、训练曲线
+src/analyze_transformer.py       # 配对统计、分组、注意力图、成本
+run_transformer.sh               # 6 组训练 + 评估 + 汇总 + 分析
+docs/微单元_生成式数据增强方案.md
+```
+

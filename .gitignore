@@ -9,6 +9,18 @@ outputs/checkpoints/
 # 原始运行日志：体积大，指标日志见 outputs/logs/*.csv
 outputs/logs/*.log
 
+# 微单元：合成数据与 checkpoint 可重新生成；保留 CSV、指标与图表
+data/BUSI_synth/
+outputs/micro/checkpoints/
+outputs/micro/logs/*.log
+outputs/micro/figures/*_predictions.png
+
+# PPT 导出中间件：可由 transformer_ppt/build.py 重新生成
+transformer_ppt/exports/
+
+# 实验一：脚本运行时生成的演示密钥（可重新生成，禁止提交）
+experiment1_medical_encryption/experiment1_keys/
+
 # Python
 __pycache__/
 *.py[cod]

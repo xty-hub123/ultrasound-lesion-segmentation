@@ -103,7 +103,15 @@ def plot_curves(log_rows, save_path: Path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", choices=["busi", "tn3k"], required=True)
-    ap.add_argument("--model", choices=["unet", "attunet"], required=True)
+    ap.add_argument("--model", choices=["unet", "attunet", "tunet", "convcap"], required=True)
+    ap.add_argument("--tf-layers", type=int, default=2, help="Transformer Encoder 层数")
+    ap.add_argument("--tf-dim", type=int, default=256, help="Transformer d_model")
+    ap.add_argument("--tf-heads", type=int, default=4, help="注意力头数")
+    ap.add_argument("--tf-ff", type=int, default=512, help="FFN 隐层维度")
+    ap.add_argument("--tf-dropout", type=float, default=0.1)
+    ap.add_argument("--no-pos-enc", action="store_true", help="关闭 2D 位置编码（消融）")
+    ap.add_argument("--convcap-blocks", type=int, default=2, help="容量对照卷积块数")
+    ap.add_argument("--convcap-mid", type=int, default=204, help="容量对照中间通道数")
     ap.add_argument("--epochs", type=int, default=150)
     ap.add_argument("--img-size", type=int, default=256)
     ap.add_argument("--batch-size", type=int, default=16)
@@ -115,6 +123,8 @@ def main():
     ap.add_argument("--data-root", default="data")
     ap.add_argument("--out-dir", default="outputs")
     ap.add_argument("--tag", default=None)
+    ap.add_argument("--train-split", default=None, help="自定义训练 split 文件（微实验用）")
+    ap.add_argument("--val-split", default=None, help="自定义验证 split 文件（微实验用）")
     ap.add_argument("--max-train-batches", type=int, default=0, help="调试用: 每轮限制批数, 0 不限制")
     args = ap.parse_args()
 
@@ -132,8 +142,10 @@ def main():
 
     # 数据
     split_dir = Path(args.data_root) / "splits"
-    train_ds = UltrasoundSegDataset(split_dir / f"{args.dataset}_train.txt", args.data_root, args.img_size, train=True)
-    val_ds = UltrasoundSegDataset(split_dir / f"{args.dataset}_val.txt", args.data_root, args.img_size, train=False)
+    train_split = Path(args.train_split) if args.train_split else split_dir / f"{args.dataset}_train.txt"
+    val_split = Path(args.val_split) if args.val_split else split_dir / f"{args.dataset}_val.txt"
+    train_ds = UltrasoundSegDataset(train_split, args.data_root, args.img_size, train=True)
+    val_ds = UltrasoundSegDataset(val_split, args.data_root, args.img_size, train=False)
     train_loader = DataLoader(
         train_ds, batch_size=args.batch_size, shuffle=True, num_workers=args.num_workers,
         pin_memory=True, drop_last=False,
@@ -141,7 +153,18 @@ def main():
     val_loader = DataLoader(val_ds, batch_size=args.batch_size, shuffle=False, num_workers=args.num_workers, pin_memory=True)
 
     # 模型 / 优化器
-    model = build_model(args.model, base=args.base).to(device)
+    model = build_model(
+        args.model,
+        base=args.base,
+        tf_layers=args.tf_layers,
+        tf_dim=args.tf_dim,
+        tf_heads=args.tf_heads,
+        tf_ff=args.tf_ff,
+        tf_dropout=args.tf_dropout,
+        tf_pos=not args.no_pos_enc,
+        convcap_blocks=args.convcap_blocks,
+        convcap_mid=args.convcap_mid,
+    ).to(device)
     n_params = sum(p.numel() for p in model.parameters())
     optimizer = torch.optim.Adam(model.parameters(), lr=args.lr)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs, eta_min=1e-5)
